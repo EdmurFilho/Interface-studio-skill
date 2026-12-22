@@ -17,7 +17,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 **The hero**
 - Visitors judge a site in about 50 ms and leave within 3–5 seconds if they're lost. Design the hero first and make it the strongest section.
-- The hero answers four questions: where am I, what do I get, why should I care, what do I do next. Use an eyebrow line, a specific headline, one CTA and a supporting visual.
+- The hero answers four questions: where am I, what do I get, why should I care, what do I do next. Use a specific headline, one CTA and a supporting visual. No eyebrow (the small label above the headline): put that information in the headline or subhead.
 - One "star" visual per page, grown from the product's story. You can surround the hero text with product-related objects that thin out toward the edges, keeping clear space around the text.
 
 **Building hierarchy**
@@ -121,7 +121,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - Precise ratings and counts (4.9 stars, 221 reviews).
 - **Choosing options:**
   - Variants as visible swatches or chips, not dropdowns.
-  - Purchase options as side-by-side cards, with the preferred one preselected and tagged "most popular" and the reassurance inside it.
+  - Purchase options as side-by-side cards, with the preferred one preselected, the reassurance inside it, and a tag that says who it's for ("Best for a first plant") rather than "most popular".
   - Progressive disclosure for bundles.
 - **The CTA:**
   - Outcome-oriented CTA copy.
@@ -135,7 +135,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - The secondary CTA is visually weaker.
   - Put a CTA in the top-right of the nav.
   - Distinct conversion paths get visibly distinct buttons.
-- **Proof:** high on the page and next to CTAs: logo bars, testimonials with specific numbers, count-up stats.
+- **Proof:** high on the page and next to CTAs: logo bars, testimonials with specific numbers. Use only real figures, in context: no invented metrics, no row of big numbers, no numbers that count up on load.
 - **Copy:** friendly, plain language instead of corporate jargon.
 - **Small pages:** a playful, on-brand 404 page.
 

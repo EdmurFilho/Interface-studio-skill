@@ -20,9 +20,9 @@ Load when the direction phase starts, and again when locking tokens. Part of the
   - Dashboards and mobile: ∛φ ≈ 1.174.
 - **Fluid sizing:** use `clamp(min, preferred, max)`, interpolating between a 320px and a 1920px viewport.
 - **Line-height:** about 150% for body text, 110–130% for headings. Increase it for small text and long lines.
-- **Letter-spacing:** start large headings at −1% to −2% and tune by eye for the font: high-contrast or optical serifs (Fraunces, Instrument Serif) usually need less tightening than geometric sans. Letters must never touch at the largest size. Loosen small text.
+- **Letter-spacing:** start large headings at −1% to −2% and tune by eye for the font: high-contrast or optical serifs usually need less tightening than geometric sans. Letters must never touch at the largest size. Loosen small text.
 - **Limits:** landing pages use 6 font sizes at most. Dashboards rarely go above 24px. Mobile body text is larger, around 17px on iOS.
-- **Fonts:** 1–2 families is standard and 3 is the maximum. Pick the headline font first as the anchor, then pair it for contrast in width or style. Never pair near-duplicates. Readability beats personality: headings may carry character, body text should disappear. No display or handwritten fonts for small text.
+- **Fonts:** 1–2 families is standard and 3 is the maximum. Pick the headline font first as the anchor, then pair it for contrast in width or style. Never pair near-duplicates. Unless the brand kit asks for them, skip the faces AI reaches for by default: Inter, Roboto, Geist, Space Grotesk, Plus Jakarta Sans, Fraunces, Instrument Serif. Readability beats personality: headings may carry character, body text should disappear. No display or handwritten fonts for small text.
 - **Hierarchy within text:** use distinct weight and opacity steps, about 100% for primary text and 40–70% for secondary. Avoid ultra-thin and ultra-black weights in body text.
 - AI guesses fonts badly from images. Name the matching font explicitly.
 

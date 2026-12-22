@@ -23,6 +23,15 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 ### AI tells to flag
 
+**If the user's brand kit requires one of these, it isn't a fault.** Keep it, and make the layout, imagery and idea carry the difference instead.
+
+**Today's default looks** (each reads as AI-made, whatever the subject)
+- A cream or beige background with a high-contrast serif and a terracotta or clay accent.
+- Near-black with a single acid-green or orange-red accent.
+- A newspaper look: hairline rules, dense columns, no radius.
+- The SaaS card kit: rounded cards, soft shadows and an icon tile above each heading.
+- Template labels: an all-caps, letter-spaced eyebrow above headings, 01 / 02 / 03 on things that aren't a sequence, "A · B · C" strings, an arrow after every link.
+
 **Type and color**
 - One default font everywhere.
 - An indigo-to-violet gradient, or any decorative gradient.
@@ -33,7 +42,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 **Layout and components**
 - Exactly three identical feature cards.
 - Mixed radii, nested cards, cards with both fill and stroke.
-- Black borders, stray dividers, uneven gaps between sections.
+- Black borders, a coloured stripe down one side of a card, stray dividers, uneven gaps between sections.
 - Sections stitched from unrelated templates.
 - Everything equally big.
 
@@ -45,8 +54,8 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 **Behavior and data**
 - A ghost button as the primary CTA.
-- Duplicated KPIs; pretty but unreadable charts.
-- Generic fade-ins.
+- Invented metrics, a row of big numbers, duplicated KPIs; pretty but unreadable charts.
+- Generic fade-ins, numbers that count up on load.
 - A tour modal for onboarding.
 - Missing tooltips, empty states or hover states.
 
