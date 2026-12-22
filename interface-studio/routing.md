@@ -25,10 +25,10 @@ The orchestrator reads this file to decide which expert, library or tool to load
 | Several things animate together | choreograph (Emil) | What leads, what follows, what stays still |
 | Mobile web target | mobile-native (Emil) | Tap states, safe areas, 100vh, input zoom |
 | Writing web platform code | Modern Web Guidance | Modern CSS/HTML instead of legacy JS; respects the Baseline target |
-| Before every review | Playwright render check, plus Chrome DevTools if present (`check.md`) + web-design-guidelines + impeccable audit + break-ui | Visual check, guidelines, accessibility, worst-case data |
+| Before every review | Playwright render check, then the independent review, then impeccable's detector (all in `check.md`) + break-ui on new components | Honest verdict, AI tells, worst-case data. Don't also run impeccable critique; it repeats the review |
 | Any animation added | review-animations (Emil) | Strict craft bar for motion |
 | User corrects the design | learn-taste (Emil) | Turns corrections into lasting DESIGN.md rules |
-| Before handoff | Cloudflare web-perf | Core Web Vitals, Lighthouse |
+| Before handoff | Cloudflare web-perf + web-design-guidelines + impeccable audit | Core Web Vitals, guidelines, accessibility |
 | Saving the design system | impeccable extract + DESIGN.md (see handoff.md) | Reusable, portable tokens and components |
 | Nothing narrower fits | impeccable | Fallback |
 

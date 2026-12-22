@@ -51,7 +51,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 | 4 | **Lock** | `direction.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written; UI library chosen and themed from the tokens. In implement mode with React, a design-system linter suggested if none is set up (`routing.md`, section 3) |
 | 5 | **Screen inventory** | (none) | User confirmed the list of screens and flows; the most important screen goes first |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |
-| 7 | **Self-check** | `check.md` | Critique passed, AI tells cleared, before every review the user sees |
+| 7 | **Self-check** | `check.md` | Independent review passed (or its open failures stated) and detector run, before every review the user sees |
 | 8 | **Review and refine** | `check.md` + `routing.md`, section 5 | User is happy, or the soft limit is reached |
 | 9 | **Finish check and polish** | `polish.md` | Result matches the interview's "what finished looks like"; motion added and reviewed |
 | 10 | **Handoff** | `handoff.md` | Deliverables written; design system saved; learn-taste run |
@@ -75,7 +75,7 @@ How you handle them:
 - **Snapshot.** Take one before each batch so it can be rolled back: a git commit if the project uses git, otherwise a copy of the files you'll touch in `design/snapshots/<n>/`. Keep that snapshot's Playwright screenshots too, for the visual diff.
 - **Stay small.** Make the smallest patch that works, and touch only the tagged components.
 - **Re-check.** Run the self-check after each batch, scoped to what changed.
-- **Converge.** Stop when the critique scores stop improving. After about 5 rounds, suggest wrapping up or re-locking the direction.
+- **Converge.** Make at most two automatic fix rounds per review, and keep the best version, not the last (`check.md`). After about 5 rounds of user requests, suggest wrapping up or re-locking the direction.
 - **Learn.** When the user corrects the design, record it with learn-taste.
 
 ## Orchestrator rules
@@ -107,7 +107,7 @@ How you handle them:
 Delegate only tasks that are independent, have a clear output and produce messy intermediate work:
 - **Research:** one subagent per group of references.
 - **Direction samples:** one per direction.
-- **Self-check:** done by a checker that didn't build the screens.
+- **Self-check:** one reviewer that didn't build the screens. It gets only the inputs listed in `check.md`, never your reasoning.
 - **Building screens:** one per screen, but only after the tokens are locked.
 
 How to run them:

@@ -65,21 +65,64 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 - **Storybook MCP**, when present: run the story tests (interaction and accessibility) and fix failures before review.
 - Never report a check as done when its tool was missing. Say what was checked, and how.
 
-## Critique rubric (from Open Design's critique skill)
+## Independent review
 
-Score each review on 5 dimensions, 0–10 each:
+Agents reliably overrate their own work, so the builder never judges its own screens. Do this review silently, before the user sees them.
 
-1. **Philosophy:** does it express the locked direction and the brief's intent?
-2. **Visual hierarchy:** is the one thing that matters most clearly first?
-3. **Detail:** spacing, type, states, alignment, the AI tells.
-4. **Functionality:** flows work, states exist, accessible, responsive.
-5. **Innovation:** is anything memorable, or is it a template? Score it against the primary reference and the "usual patterns" list, not against generic sites: if the page uses most of those patterns unchanged, Innovation is 6 at most.
+### Who reviews, and what they get
 
-Rules:
-- **Don't grade-inflate.** An average above 8 is suspicious; recheck before reporting it.
-- **Fixes come with the scores:** list what to fix, in priority order, with the smallest patch for each.
-- **Let the user see the work first.** Don't present a critique of a screen in the same turn you first show it; self-critique silently before showing, or critique on request.
-- **Converge, don't loop.** In the refine loop: critique → smallest useful patch → re-critique. Stop when the scores stop improving or the round limit is hit, then give a short diff summary of what changed.
+- Use a fresh subagent that didn't build the screens. Give it **only** the brief, `design/research/references.md`, the chosen direction, the screenshots (one per screen-height section, desktop and mobile, plus the previous version if there is one) and the Playwright results.
+- **Never pass on the builder's reasoning**, its opinion of the result, or detector findings. They anchor the reviewer.
+- No subagents? Do the review yourself from the screenshots, not the code, and tell the user: "I reviewed my own work; no independent reviewer was available."
+
+### What the reviewer answers
+
+Yes or no to each question, naming the element or screenshot that proves it. **An answer without evidence counts as a fail.** There are no 0–10 scores.
+
+*Is it this brand's?*
+1. **Not swappable:** cover the logo and change the name. Would the page be wrong for an unrelated brand? If it would still work, this fails.
+2. **Has an idea:** can you state the page's idea in one sentence, and point to the element that carries it?
+3. **Follows the direction:** is the chosen direction's signature element visible in the first screen?
+4. **Breaks from the category:** are fewer than half of the "usual patterns" used unchanged? List the ones you see.
+
+*Does it work?*
+
+5. **Hierarchy:** on every screen, is one thing clearly first, and is it the right thing?
+6. **Type:** is display type clean at full size, with no touching letters?
+7. **Layout:** no clipping, overlap, uneven gaps or empty image areas, at every width?
+8. **Consistency:** do names, prices, numbers and labels agree on every screen?
+9. **Function:** do all flows and states in the screen inventory pass in the Playwright results?
+10. **Rules:** are the locked tokens and the brand's own rules respected?
+
+**Adjust for the job:**
+- App and dashboard UI: for 1–4, ask whether the structure comes from this product's data and tasks. Familiar controls are fine.
+- Direct mode: judge 1–4 against the user's spec or reference instead.
+- Upkeep mode: skip 1–4 unless the user asked for a new look.
+
+### Then compare
+
+- **Against the primary reference:** which one is more specific to its subject, and why?
+- **Against the previous version:** better, same or worse? If it's close, compare again with the order swapped.
+
+### Verdict
+
+- **Ship:** everything passes.
+- **Fix:** something in 5–10 fails. List fixes in priority order, with the smallest patch for each.
+- **Rethink:** something in 1–4 fails. Polish can't fix a missing idea: rework the structure or signature element from the locked direction. If the direction itself is the problem, tell the user and offer to reopen it.
+
+### Detector, after the verdict
+
+- Run `npx -y impeccable@latest detect --json <file, folder or URL>`. It's rule-based and free: no model, no account. For a URL, run it again with `--viewport 390x844`. Exit code 2 means it found something, not that it broke.
+- Fix what's real. A finding the user's brand kit requires (its own font or background colour) is accepted, not fixed; note it once in the brief.
+- It misses things, including tight headline tracking. A clean result doesn't replace the review.
+- If it can't run, say so and use the AI tells list above.
+
+### Stopping
+
+- **At most two automatic fix rounds** before the user sees the work. Rounds the user asks for don't count.
+- **Keep the best version, not the last.** If a round made things worse, go back to its snapshot.
+- If something still fails after two rounds, show the work and say what fails in one line.
+- Let the user see the work first: report only the verdict and what's unresolved, not the whole critique. The user's own preference always beats the reviewer's.
 
 ## Easy-to-miss checks
 

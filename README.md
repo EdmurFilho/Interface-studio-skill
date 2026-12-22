@@ -22,7 +22,7 @@ Interview → Research → Direction → Lock → Screens → Build → Self-che
 | **Lock** | Type, spacing, colour and motion tokens, plus a `DESIGN.md`. The UI library is themed from the tokens, never shipped with its default look |
 | **Screen inventory** | You confirm the list of screens and flows; the most important one is built first |
 | **Build** | Every state included (empty, loading, error, success), with stable `data-component` IDs you can point at |
-| **Self-check** | Playwright screenshots at 4 widths, flows, reduced motion and a visual diff, then a 5-dimension critique, done before you see anything |
+| **Self-check** | Playwright screenshots at 4 widths, flows, reduced motion and a visual diff, then an independent reviewer that didn't build the screens and a free rule-based detector, all before you see anything |
 | **Refine** | Cheapest way first: direct edits on the canvas, point at a component ID, quick-action chips, annotated screenshots, then chat. Changes are batched, sized, snapshotted and re-checked |
 | **Polish** | Checked against your definition of "finished", then motion is added and reviewed |
 | **Handoff** | Data contract, component map, states, end-to-end tests, a README, and the design system saved for next time |
@@ -34,7 +34,7 @@ It also has two shorter entry modes: **Direct**, when you already have a detaile
 - Only the current phase's rules are loaded, not the whole skill.
 - The direction is chosen from cheap samples before any real build.
 - Edits are batched and scoped to the components you tagged.
-- It stops refining when critique scores stop improving (about 5 rounds), and suggests wrapping up instead of looping.
+- It fixes its own findings in at most two automatic rounds, keeps the best version, and suggests wrapping up after about 5 rounds of your changes.
 
 ### The experts it orchestrates
 
