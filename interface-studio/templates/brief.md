@@ -49,9 +49,15 @@
 | Modern Web Guidance | | | |
 | shadcn MCP / Storybook MCP | | | |
 
+## Ideas considered
+
+| Idea, in one line | Kept or dropped | Why |
+|---|---|---|
+
 ## Direction (locked)
 
 - **Chosen direction:** link to `design/directions/`
+- **Its idea in one sentence, and its signature element:**
 - **UI library:** themed from the tokens
 - **Tokens:** `design/tokens/`; DESIGN.md at the project root
 - **Motion motifs:**

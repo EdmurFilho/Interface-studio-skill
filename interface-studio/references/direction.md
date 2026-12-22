@@ -81,11 +81,21 @@ How to apply them:
 - If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`routing.md`, section 4).
 - In implement mode with a React design system, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 3).
 
-## Direction picker (from Open Design)
+## Choosing the directions
 
-- Offer **4 directions** by default. Make them differ on three axes at once: **visual** (look), **structural** (layout) and **tonal** (voice and feel). Options that differ only in colour aren't real choices.
+**Ideas first, in text. Draw nothing until these steps are done:**
+
+1. **Write 7 one-line ideas** from the audience's world and the product's own story: places, objects, habits, tools, words. "Prices are written up like a workshop job card" is an idea; "warm and minimal" is not.
+2. **Cross out** the category default (`design/research/references.md`, "Usual patterns in this category") and its obvious opposite. If most sites are soft and green, stark black is just the second guess.
+3. **Swap test:** would the idea still work for an unrelated brand? Cross it out, or make it specific.
+4. **Same-answer test:** would you give this answer to any similar brief? Then change it, and note what you changed.
+5. **Pick 4** and write them in the brief under "Ideas considered", with the ones you dropped and why.
+
+**Then make them different.** Any two directions must differ on at least 3 of these 6: layout, type, colour, imagery, voice, signature element. If two are too close, replace one. The brand kit may fix some of these (often type and colour); then differ on 3 of the rest. Options that differ only in colour aren't real choices.
+
+**The 4 directions:**
 - **Three grounded directions** build on the research: the primary reference and the brand kit, each with its own idea.
-- **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a plant subscription: plans shown as shop tags hanging on a rail, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
+- **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a bike repair service: prices as a filled-in workshop job card, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
 - **Never spend a slot on a deliberately generic option** ("the usual", "the safe one"). The grounded directions are already familiar enough.
 - Present them as cards the user picks from (or mixes), with one line on what each is good for.
 

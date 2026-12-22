@@ -46,8 +46,8 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 | # | Phase | Load | Done when |
 |---|---|---|---|
 | 1 | **Interview** | `interview.md` | One prefilled discovery form answered (skip it if the prompt covered everything). Mode is set: implement or demo |
-| 2 | **Research** | `research.md` | 3–5 outside references studied and written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
-| 3 | **Direction** | `direction.md` | User picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas (`routing.md`, section 4) |
+| 2 | **Research** | `research.md` | 3–5 outside references, one from outside the category, written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
+| 3 | **Direction** | `direction.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas (`routing.md`, section 4) |
 | 4 | **Lock** | `direction.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written; UI library chosen and themed from the tokens. In implement mode with React, a design-system linter suggested if none is set up (`routing.md`, section 3) |
 | 5 | **Screen inventory** | (none) | User confirmed the list of screens and flows; the most important screen goes first |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |

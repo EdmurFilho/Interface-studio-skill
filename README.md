@@ -17,8 +17,8 @@ Interview → Research → Direction → Lock → Screens → Build → Self-che
 | Phase | What happens |
 |---|---|
 | **Interview** | One prefilled form, asked once. Covers what to build and why, core features, what "finished" looks like, any brand material or design system, and whether you want a quick **demo** or the real **implementation** |
-| **Research** | 3–5 outside references studied, one picked as the primary style, plus a list of the patterns everyone in the category uses (so it knows what to break) |
-| **Direction** | **4 distinct directions**, one of them a deliberate convention-breaker, drafted on a canvas you can edit by hand (Claude's built-in design, Open Design or Figma, otherwise HTML) |
+| **Research** | 3–5 outside references studied, at least one from outside the category, one picked as the primary style, plus a list of the patterns everyone in the category uses (so it knows what to break) |
+| **Direction** | Ideas are tested for sameness in plain text, then **4 distinct directions**, one of them a deliberate convention-breaker, are drafted on a canvas you can edit by hand (Claude's built-in design, Open Design or Figma, otherwise HTML) |
 | **Lock** | Type, spacing, colour and motion tokens, plus a `DESIGN.md`. The UI library is themed from the tokens, never shipped with its default look |
 | **Screen inventory** | You confirm the list of screens and flows; the most important one is built first |
 | **Build** | Every state included (empty, loading, error, success), with stable `data-component` IDs you can point at |

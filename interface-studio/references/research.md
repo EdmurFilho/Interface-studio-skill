@@ -22,8 +22,9 @@ Load when the research phase starts. Part of the frontend design skill; the orch
 "Let the agent choose" means **you** do the research; it never means skipping it.
 - The brand's own photos are materials, not research. Use them, but still look outside.
 - Gather 3–5 outside references: Mobbin for flows and screens if it's connected, plus web search for shipped sites in the same niche and in adjacent ones (e.g. home goods or DTC subscriptions for a plant shop).
+- **At least one must come from outside the category** and its neighbours: a museum label, a transit map, a tool catalogue, a game menu. Take its structure or idea, not its skin.
 - For each one, write in `design/research/references.md`: the link, what to take from it (structure, a pattern, a detail), and what not to take.
-- Pick one as the primary style and say why. Then build the directions from it.
+- Pick one as the primary style and say why. If it's a mainstream site in the same category, take craft and clarity from it, not its layout, or everything drifts to the norm.
 
 ## Usual patterns in this category
 
