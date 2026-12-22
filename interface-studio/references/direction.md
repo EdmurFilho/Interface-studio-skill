@@ -98,6 +98,8 @@ How to apply them:
 - **Three grounded directions** build on the research: the primary reference and the brand kit, each with its own idea.
 - **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a bike repair service: prices as a filled-in workshop job card, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
 - **Never spend a slot on a deliberately generic option** ("the usual", "the safe one"). The grounded directions are already familiar enough.
+- **Same content in every sample.** All four show the hero plus the same content-heavy section (products, pricing, the main table), with the same real copy, facts and photos. Otherwise the user picks the better headline, not the better direction.
+  - Imagery and voice can still differ: crop, grade or frame the same photos differently, or reword the same facts. If a direction needs a photo that doesn't exist yet, say so next to it.
 - Present them as cards the user picks from (or mixes), with one line on what each is good for.
 
 ## Choosing the asset source for the hero

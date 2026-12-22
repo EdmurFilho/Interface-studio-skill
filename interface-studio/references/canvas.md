@@ -2,14 +2,14 @@
 
 Load when the direction phase starts, or earlier if the user works in Figma. Part of the frontend design skill; the orchestrator loads only the files the current phase needs.
 
-**Showing the directions on a canvas is the expected path, not an extra.** A canvas lets the user compare the 4 directions side by side, comment on them and edit them by hand, which is the cheapest kind of change. Fall back to HTML samples only after you've actually checked for a canvas, and record in the brief what you checked and what you found.
+**Showing the directions on a canvas is the expected path, not an extra.** A canvas lets the user compare the 4 directions side by side, comment on them and edit them by hand, which is the cheapest kind of change. Whatever the canvas, the samples share the same content (`direction.md`, "Choosing the directions"). Fall back to HTML samples only after you've actually checked for a canvas, and record in the brief what you checked and what you found.
 
 | Order | Canvas | How to check | What to do |
 |---|---|---|---|
 | 1 | **Claude's built-in design** (formerly the standalone Claude Design, closed December 2026) | A Design artifact type in your tools (claude.ai or the desktop app), or `/design` in Claude Code | Draft the 4 directions as Design artifacts; the user edits by hand, comments and picks |
 | 2 | **Open Design** | Its MCP tools in your session, or the app installed (Windows: `%LOCALAPPDATA%\Programs\Open Design`; macOS: `/Applications/Open Design.app`) | **Connected:** draft there directly with its create-project and write-file tools; if they're missing or refuse, ask the user to draft in the app. Don't use its start-run tool: it starts a second agent. Give components `data-od-id` as well as `data-component`, so its comments can target them. **Installed but not connected:** offer to connect it (`od mcp install <agent>`, or the app's MCP settings), or ask the user to open the app so you can draft there and read the result back from its project files. **Not installed:** suggest it once, as the default canvas: it's free and open source (Apache-2.0), needs the desktop app (macOS/Windows) or Docker, plus a coding-agent CLI or an API key |
 | — | **Figma** | Figma tools in your session, a figma.com link, or the user mentions Figma | Its own path, see below |
-| 3 | **HTML samples** | Only when there's no canvas, and the user declined or can't use Open Design | One HTML file per direction in `design/directions/`, plus an `index.html` that shows all four side by side, each linking to its full-size page |
+| 3 | **HTML samples** | Only when there's no canvas, and the user declined or can't use Open Design | One HTML file per direction in `design/directions/`, plus an `index.html` that shows all four side by side, each linking to its full-size page. On the full-size pages, add a small 1–4 switcher in a corner that keeps the scroll position. It's for choosing only: never carry it into the build |
 
 **`od` on PATH proves nothing:** macOS and Linux ship an unrelated `od` command.
 

@@ -22,6 +22,12 @@ If the user hasn't said what's wrong, ask one question: is the problem that some
 
 The refine loop uses this table too. It lives in `routing.md`, section 3.
 
+## Choosing a new direction for an existing page
+
+- Draw the samples from the page's own content: its hero plus one content-heavy section, with its real copy and images.
+- Show the current version next to them, so the user can judge whether a change is worth it.
+- Keep the current version in `design/snapshots/` until the user has approved the finished replacement.
+
 ## Rules
 
 - **Read first.** Before changing anything, read the existing tokens, components and `DESIGN.md`. Extend the system; don't replace it.
