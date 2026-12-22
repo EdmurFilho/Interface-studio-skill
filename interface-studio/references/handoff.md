@@ -33,9 +33,9 @@ Before handing anything off:
 
 ## Save the design system
 
-- **Extract.** Run impeccable extract to pull reusable tokens and components into the design system.
-- **Document.** Keep `DESIGN.md` current (impeccable document). Link it from `design/brief.md`.
-- **Learn.** End the session with learn-taste, so the user's corrections become lasting rules in `DESIGN.md`. Put them under a "Learned rules" section, so the spec sections stay intact.
+- **Extract.** Run impeccable extract to pull reusable tokens and components into the design system. It changes code, so re-run the Playwright checks and visual diff afterwards.
+- **Document.** Keep `DESIGN.md` current (impeccable document), and lint it again (`direction.md`, "Writing the locked direction down"). Link it from `design/brief.md`.
+- **Learn.** End the session with learn-taste, so the user's corrections become lasting rules in `DESIGN.md`. It proposes rules and writes only the ones the user approves, next to the topic they belong to.
 - **Reuse.** The next project for the same brand starts from this saved system and skips those interview questions.
 
 ## Portable design system

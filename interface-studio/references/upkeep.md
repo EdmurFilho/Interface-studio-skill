@@ -10,7 +10,8 @@ If the user hasn't said what's wrong, ask one question: is the problem that some
 
 | Problem | Call |
 |---|---|
-| Looks bad or generic | impeccable critique + audit, then taste-skill |
+| Looks generic | Questions 1–4 of the review in `check.md`. If they fail, tell the user it needs a new direction, not polish, and offer to choose one (`direction.md`) |
+| Looks bad, but the idea is right | The full review in `check.md`, plus impeccable audit |
 | Motion is bad | improve-animations (Emil) |
 | Motion is missing | find-animation-opportunities (Emil) |
 | Too much motion | remove-animations (Emil) |

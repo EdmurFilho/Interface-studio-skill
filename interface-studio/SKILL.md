@@ -19,6 +19,8 @@ If the user asks to set up, install or update this skill, or hands you this fold
 - `references/<phase>.md`: the rules for one phase. Load only the current phase's file, when that phase starts.
 - `references/shared.md`: caveats and source conflicts. Read once at session start.
 - `templates/brief.md`: the shape of the project brief.
+
+**After the conversation is compacted or summarized, reread `routing.md`, `design/brief.md` and the current phase's file before continuing.** Files you read earlier aren't restored for you.
 - `SETUP.md`: how to install everything this skill uses. Read it only when asked to set up.
 
 Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only for orientation.
@@ -27,7 +29,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 
 - **Experts may not be installed.** If one is missing, use the rules in the matching `references/` file instead; the workflow still runs. At session start, if the core experts (impeccable, taste-skill, Emil Kowalski's skills) are all missing, suggest installing them once, in one message, then carry on either way.
 - **You own the conversation.** Call an expert with a specific task and the brief. Don't let it run its own intake, greeting or questionnaire with the user.
-- **No double interview.** Some experts demand context first (impeccable wants `PRODUCT.md`). Write that file from the brief before calling them, so they don't ask again.
+- **No double interview.** Some experts demand context first (impeccable wants `PRODUCT.md`). Write that file from the brief before calling them, so they don't ask again (`routing.md`, "Calling impeccable").
 - **Long experts:** some SKILL.md files are very long. Read one once per session; after that, read only the section you need, or hand the task to a subagent that returns just the result.
 
 ## Session start
@@ -48,7 +50,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 | 1 | **Interview** | `interview.md` | One prefilled discovery form answered (skip it if the prompt covered everything). Mode is set: implement or demo |
 | 2 | **Research** | `research.md` | 3–5 outside references, one from outside the category, written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
 | 3 | **Direction** | `direction.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas (`routing.md`, section 4) |
-| 4 | **Lock** | `direction.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written; UI library chosen and themed from the tokens. In implement mode with React, a design-system linter suggested if none is set up (`routing.md`, section 3) |
+| 4 | **Lock** | `direction.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written and linted; UI library chosen and themed from the tokens. In implement mode, a design-system linter suggested if none is set up (`routing.md`, section 3) |
 | 5 | **Screen inventory** | (none) | User confirmed the list of screens and flows; the most important screen goes first |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |
 | 7 | **Self-check** | `check.md` | Independent review passed (or its open failures stated) and detector run, before every review the user sees |
@@ -84,11 +86,11 @@ How you handle them:
 - Load only what the current phase needs. That's where the usage savings come from.
 - Call one expert, or one short sequence, at a time.
 - Give each decision one lead expert:
-  - impeccable leads direction and build.
-  - taste-skill supplies style registers.
+  - This skill leads direction; impeccable leads the build from the locked direction.
+  - taste-skill only gives a second opinion on direction.
   - Emil's skills lead motion and component feel.
 - Load specialists (scroll-craft, 3D, maps, demos) only when the brief calls for them.
-- If nothing narrower fits, use impeccable as the fallback.
+- If nothing narrower fits, use impeccable as the fallback, except for choosing a direction.
 
 **Keeping the work consistent**
 - Experts read the brief; they never call each other. You merge their results into `design/brief.md`.

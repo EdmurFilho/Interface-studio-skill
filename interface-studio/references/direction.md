@@ -77,9 +77,10 @@ How to apply them:
 
 - Write the locked direction as `DESIGN.md`, following Google's open DESIGN.md spec. Include the reasoning, not just the values, so any agent can follow it.
 - Document every state of each component (hover, focus, disabled, loading, error, empty), not only the default.
-- If the DESIGN.md CLI is available, export tokens to Tailwind or W3C design tokens instead of hand-copying values.
+- **Lint it** with the free DESIGN.md CLI: `npx -y @google/design.md lint DESIGN.md` (Windows: `npx -y -p @google/design.md designmd lint DESIGN.md`). Read the output, not just the exit code: contrast failures are only warnings. It checks this file, not your code.
+- Export tokens with the same CLI (`export --format css-vars`, `css-tailwind` or `dtcg`) instead of hand-copying values.
 - If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`routing.md`, section 4).
-- In implement mode with a React design system, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 3).
+- In implement mode, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 3).
 
 ## Choosing the directions
 

@@ -40,13 +40,14 @@ It also has two shorter entry modes: **Direct**, when you already have a detaile
 
 Each decision has one lead, so experts don't fight:
 
-- **[impeccable](https://github.com/pbakaus/impeccable)** leads direction, build and critique.
-- **[taste-skill](https://github.com/Leonxlnx/taste-skill)** supplies style registers and anti-generic rules.
+- **Interface Studio itself** leads the direction, so nothing asks you the same questions twice.
+- **[impeccable](https://github.com/pbakaus/impeccable)** leads the build, and its free detector flags AI tells.
+- **[taste-skill](https://github.com/Leonxlnx/taste-skill)** gives a second opinion when directions feel too similar.
 - **[Emil Kowalski's skills](https://github.com/emilkowalski/skills)** lead motion, component feel and UI library choice.
 
 Specialists are loaded only when the brief calls for them: GSAP and transitions.dev for motion, scroll-craft for scroll-driven pages, MengTo's skills for 3D, Mapbox cartography for maps, stageshow for product demos, Cloudflare's web-perf and Google's Modern Web Guidance for checks.
 
-UI libraries are picked per project from a catalog that includes shadcn/ui, Radix, Base UI, Sonner, Vaul, cmdk, NumberFlow, Magic UI, Aceternity UI, daisyUI, HeroUI and Ant Design.
+UI libraries are picked per project from a catalog that includes shadcn/ui, Radix, Base UI, Sonner, cmdk, NumberFlow, Magic UI, Aceternity UI, daisyUI, HeroUI and Ant Design.
 
 **None of these are required.** If an expert isn't installed, the skill falls back to its own rules for that phase and keeps going. Optional tools (Figma, Open Design, Chrome DevTools, Blender, Mobbin and others) are detected, never demanded, and each is suggested at most once.
 
@@ -74,9 +75,9 @@ Install tiers:
 | Tier | Includes |
 |---|---|
 | **Core** | The skill, impeccable, taste-skill, Emil Kowalski's skills, Vercel's web design guidelines, Playwright |
-| **Everything** | Core, plus motion, specialist and checking skills and Chrome DevTools for agents. MengTo's repo alone adds about 200 skills, so the agent mentions it first |
+| **Everything** | Core, plus motion, specialist and checking skills and Chrome DevTools for agents: about 30 skills in all, only the ones the workflow uses |
 
-**Requirements:** Node.js 18 or newer (20+ preferred), npm and git.
+**Requirements:** Node.js 22.20 or newer, npm and git.
 
 ### Option 2: install just the skill
 
@@ -142,7 +143,7 @@ interface-studio/
 
 ## Credits
 
-Interface Studio stands on the work of the people behind the skills and libraries it routes to, including pbakaus/impeccable, Leonxlnx/taste-skill, emilkowalski/skills, Jakubantalik/transitions.dev, greensock/gsap-skills, MengTo/Skills, mapbox/mapbox-agent-skills, benjitaylor/skills, nateherkai/scroll-craft, vercel-labs/agent-skills, cloudflare/skills, GoogleChrome/modern-web-guidance, nextlevelbuilder/ui-ux-pro-max-skill, Playwright and the Open Design project. Each one keeps its own license; this repo contains only the orchestration skill.
+Interface Studio stands on the work of the people behind the skills and libraries it routes to, including pbakaus/impeccable, Leonxlnx/taste-skill, emilkowalski/skills, Jakubantalik/transitions.dev, greensock/gsap-skills, MengTo/Skills, mapbox/mapbox-agent-skills, benjitaylor/skills, nateherkai/scroll-craft, vercel-labs/agent-skills, cloudflare/skills, GoogleChrome/modern-web-guidance, Playwright and the Open Design project. Each one keeps its own license; this repo contains only the orchestration skill.
 
 ## License
 

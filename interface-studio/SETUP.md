@@ -4,7 +4,7 @@ Follow this file when the user asks you to set up, install or update this skill,
 
 **Default: install everything, but ask first.** Before installing anything, send one question (the question tool if you have one), then follow the answer:
 
-> I can set up interface-studio and everything it uses. That means about 15 skill repos, Playwright's browser and Chrome DevTools for agents. Some repos are large: MengTo's adds about 200 skills. How much should I install?
+> I can set up interface-studio and everything it uses. That means about 30 skills from 12 repos, Playwright's browser and Chrome DevTools for agents. How much should I install?
 > - **Everything** (recommended)
 > - **Core only:** the skill, the core experts and Playwright
 > - **Let me pick**
@@ -17,7 +17,7 @@ If the user picks "Let me pick", show the tiers below and let them choose. Never
 
 1. **Detect the platform:** Windows, macOS or Linux, and which shell you have. On Windows, call `npx.cmd`/`npm.cmd` from PowerShell, because PowerShell's script policy can block `npx`.
 2. **Check prerequisites:**
-   - `node -v` (18 or newer; 20+ preferred)
+   - `node -v` (22.20 or newer; the skills CLI needs it)
    - `npm -v`
    - `git --version`
 
@@ -36,34 +36,36 @@ If the user picks "Let me pick", show the tiers below and let them choose. Never
 Install each one globally with the skills CLI. Run them one at a time, in a single script that logs results, because each takes 10–60 seconds.
 
 ```
-npx -y skills@latest add https://github.com/<repo> -g -y -a <your-agent-id> [--skill <name>]
+npx -y skills@latest add https://github.com/<repo> -g -y -a <your-agent-id> [--skill <name> <name> ...]
 ```
 
 `<your-agent-id>` is the skills CLI's id for the agent you are (for example `claude-code`, `codex`, `cursor`). Run `npx skills@latest add --help` to see the supported ids. If your agent isn't listed, leave out `-a`. The CLI then installs to the shared `~/.agents/skills/` folder; check that your agent reads that folder, or copy the installed skills into your own global skills folder.
+
+Where a row names skills, install **only those**. The repos hold many more, and every extra skill crowds your skill list: agents shorten or drop descriptions when the list gets long, so the right expert gets harder to find. Pass several names after one `--skill`, separated by spaces.
 
 ### Core experts (tier: core)
 
 | Repo | `--skill` | What it gives the skill |
 |---|---|---|
-| `pbakaus/impeccable` | (none) | Lead expert for direction, build, critique, audit, DESIGN.md |
-| `Leonxlnx/taste-skill` | (none) | Style registers, anti-generic rules |
-| `emilkowalski/skills` | (none) | pick-ui-library, prototype, break-ui, learn-taste, the motion skills |
+| `pbakaus/impeccable` | `impeccable` | Leads the build; audit, DESIGN.md, the detector |
+| `emilkowalski/skills` | `emil-design-eng pick-ui-library prototype break-ui learn-taste choreograph mobile-native review-animations improve-animations remove-animations find-animation-opportunities animation-performance animation-vocabulary` | UI library choice, worst-case data, motion |
+| `Leonxlnx/taste-skill` | `design-taste-frontend` | Second opinion on direction |
 | `vercel-labs/agent-skills` | `web-design-guidelines` | UI review checklist |
 
 ### Motion (tier: everything)
 
 | Repo | `--skill` | What it gives the skill |
 |---|---|---|
-| `Jakubantalik/transitions.dev` | (none) | CSS micro-interactions |
-| `greensock/gsap-skills` | (none) | Timelines, ScrollTrigger |
+| `Jakubantalik/transitions.dev` | `transitions-dev` | CSS micro-interactions |
+| `greensock/gsap-skills` | `gsap-core gsap-timeline gsap-scrolltrigger gsap-react gsap-performance` | Timelines, ScrollTrigger |
 
-**motion.dev AI Kit:** its installer is interactive and won't run without a real terminal. Ask the user to run `npx motion-ai` themselves (PowerShell: `npx.cmd motion-ai`), and to choose your agent when it asks. If a `motion` skill already exists, it keeps working until then.
+**motion.dev AI Kit (free):** its installer needs a real terminal. Ask the user to run `npx motion-ai` (PowerShell: `npx.cmd motion-ai`) and choose your agent when it asks. Without a terminal, add its MCP server to your own MCP configuration instead: type `http`, URL `https://mcp.motion.dev`, following the config safety rules in section 4. If a `motion` skill already exists, it keeps working until then.
 
 ### Specialists (tier: everything)
 
 | Repo | `--skill` | Notes |
 |---|---|---|
-| `MengTo/Skills` | (none) | 3D and Three.js. **Installs about 200 skills**, many unrelated to web UI. Mention this before installing; the user may want it anyway |
+| `MengTo/Skills` | `threejs webgl-3d-object 3d-orbit-inspect-demo scroll-3d-scene-tour optimize-threejs-games` | 3D and Three.js. The repo holds about 300 skills; the workflow only uses these |
 | `mapbox/mapbox-agent-skills` | `mapbox-cartography` | Maps |
 | `benjitaylor/skills` | `stageshow` | Product demo UI |
 | `nateherkai/scroll-craft` | (none) | Scroll-driven pages. Also needs a full ffmpeg build and Chrome at use time; only tested on Windows |
@@ -73,8 +75,13 @@ npx -y skills@latest add https://github.com/<repo> -g -y -a <your-agent-id> [--s
 | Repo | `--skill` | Notes |
 |---|---|---|
 | `cloudflare/skills` | `web-perf` | Needs Chrome DevTools for agents (section 4) |
-| `GoogleChrome/modern-web-guidance` | (none) | Modern CSS/HTML instead of legacy JS |
-| `nextlevelbuilder/ui-ux-pro-max-skill` | (none) | Styles, palettes, font pairings by product type |
+| `GoogleChrome/modern-web-guidance` | `modern-web-guidance` | Modern CSS/HTML instead of legacy JS |
+
+Impeccable's detector needs no install: the self-check runs it with `npx`. Don't install Open Design's skill repo either: some of its skills share names with the experts above and could overwrite them.
+
+### Too many skills already?
+
+If the user has far more skills than this list, mention it once and let them decide. Never remove any yourself. In Claude Code, `/context` shows what the list costs, and `/skills` can set unused ones to name-only, which keeps them installed.
 
 **Check:** each repo's command exits with code 0, and the expected folders exist in your global skills folder, for example `impeccable`, `emil-design-eng`, `pick-ui-library`, `web-design-guidelines`, `web-perf`.
 
@@ -124,13 +131,13 @@ These need the user's accounts, so don't set them up. Check which are already co
 | Mobbin | Your agent's connector or MCP settings (needs a Mobbin account) | Real app flows for research |
 | Higgsfield | Connector (paid credits) | AI hero images and video |
 | Blender MCP | Blender with its MCP add-on, connected to your agent | Custom 3D renders and GLB models |
-| Open Design | Desktop app from its GitHub releases (macOS/Windows), or Docker | Fallback drafting canvas |
+| Open Design | Desktop app from its GitHub releases (macOS/Windows), or Docker. Then `od mcp install <agent>` (add `--print` to preview), or copy the snippet from its Settings → MCP server. Use Open Design's own `od`; macOS and Linux have an unrelated command with that name | Second-choice drafting canvas |
 
 Don't download or run installers for these. If the user asks you to, confirm first and name the file, its source and its size.
 
 ## 6. Per-project tools (skip during setup)
 
-shadcn MCP, Storybook MCP and design-system linters (onsystem, Deslint) are set up per project, when a project uses them. The skill suggests them at the right phase. Don't install them globally.
+shadcn MCP, Storybook MCP and design-system linters (`@shadcn/lint`, `onsystem`) are set up per project, when a project uses them. The skill suggests them at the right phase. Don't install them globally.
 
 ## 7. Verify and report
 
