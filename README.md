@@ -130,11 +130,12 @@ After each review you can:
 ```
 interface-studio/
   SKILL.md          the orchestrator: workflow, rules, subagent guide
-  routing.md        which expert, library or optional tool to use, and when
+  routing.md        which expert or optional tool to use, and when
   SETUP.md          setup instructions any agent can follow
   references/       one rules file per phase, loaded only when needed
     interview.md  research.md  direction.md  build.md  check.md
     polish.md     handoff.md   upkeep.md     shared.md
+    canvas.md     libraries.md
   templates/
     brief.md        the shape of the project brief
 evals/            compare two versions of the skill; not loaded by it

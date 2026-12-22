@@ -16,7 +16,7 @@ If the user asks to set up, install or update this skill, or hands you this fold
 ## Files
 
 - `routing.md`: which expert, library or optional tool to call, and when. Load it at session start and keep it.
-- `references/<phase>.md`: the rules for one phase. Load only the current phase's file, when that phase starts.
+- `references/<phase>.md`: the rules for one phase. Load only the current phase's files, when that phase starts.
 - `references/shared.md`: caveats and source conflicts. Read once at session start.
 - `templates/brief.md`: the shape of the project brief.
 
@@ -35,7 +35,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 ## Session start
 
 1. Read `references/shared.md` and `routing.md`.
-2. **Detect, don't ask.** Note which optional tools are present (`routing.md`, section 3). Scan the project, if there is one: stack, components, tokens, `DESIGN.md`, a saved design system, `components.json`, `.storybook/`.
+2. **Detect, don't ask.** Note which optional tools are present (`routing.md`, section 2). Scan the project, if there is one: stack, components, tokens, `DESIGN.md`, a saved design system, `components.json`, `.storybook/`.
 3. Create or open `design/brief.md` from the template. Record what you found.
    - Edit the brief's sections in place. The **Log** is one table at the very end: only ever append rows to it, never start a new list or table elsewhere.
 4. **Pick the entry mode:**
@@ -49,12 +49,12 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 |---|---|---|---|
 | 1 | **Interview** | `interview.md` | One prefilled discovery form answered (skip it if the prompt covered everything). Mode is set: implement or demo |
 | 2 | **Research** | `research.md` | 3–5 outside references, one from outside the category, written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
-| 3 | **Direction** | `direction.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas (`routing.md`, section 4) |
-| 4 | **Lock** | `direction.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written and linted; UI library chosen and themed from the tokens. In implement mode, a design-system linter suggested if none is set up (`routing.md`, section 3) |
+| 3 | **Direction** | `direction.md`, `canvas.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas |
+| 4 | **Lock** | `direction.md`, `libraries.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written and linted; UI library chosen and themed from the tokens. In implement mode, a design-system linter suggested if none is set up (`routing.md`, section 2) |
 | 5 | **Screen inventory** | (none) | User confirmed the list of screens and flows; the most important screen goes first |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |
 | 7 | **Self-check** | `check.md` | Independent review passed (or its open failures stated) and detector run, before every review the user sees |
-| 8 | **Review and refine** | `check.md` + `routing.md`, section 5 | User is happy, or the soft limit is reached |
+| 8 | **Review and refine** | `check.md` + `routing.md`, section 3 | User is happy, or the soft limit is reached |
 | 9 | **Finish check and polish** | `polish.md` | Result matches the interview's "what finished looks like"; motion added and reviewed |
 | 10 | **Handoff** | `handoff.md` | Deliverables written; design system saved; learn-taste run |
 
@@ -70,7 +70,7 @@ How the user asks for changes, cheapest first. Which ones exist depends on the h
 2. **Point and describe.** Every component carries a stable ID (`data-component`). In code, the user names the ID or the component. In demo mode you may add a dev-only overlay that shows IDs on hover; remove it at handoff.
 3. **Quick-action chips.** After each review, offer 3–4 likely next tweaks as options the user can pick.
 4. **Annotated screenshots.**
-5. **Free chat.** Map it with the "You say" table in `routing.md`, section 5.
+5. **Free chat.** Map it with the "You say" table in `routing.md`, section 3.
 
 How you handle them:
 - **Batch.** Queue the requests and apply them as one batch. Before applying, state its size: small (one component), medium (a few components on one screen) or large (several screens, or tokens).

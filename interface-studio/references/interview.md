@@ -36,8 +36,8 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
 
 ## Tools to detect during the interview
 
-- Don't ask about tools. Detect them (see `routing.md`, section 3).
-- Exception: if the user mentions Figma or pastes a figma.com link, use the Figma path in `routing.md`, section 4.
+- Don't ask about tools. Detect them (see `routing.md`, section 2).
+- Exception: if the user mentions Figma or pastes a figma.com link, use the Figma path in `canvas.md`.
 - If the user says they want to edit the drafts themselves and has no Figma connection, suggest Figma once. Explain the gain and the setup in one line each. Record the answer in the brief.
 - Ask "implement now, or a demo to implement later?" if the prompt doesn't say. Record the mode in the brief.
 
@@ -47,6 +47,6 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
 - **Prefill every answer** with your best guess from the prompt, so the user can submit the form unchanged. Say: skip what doesn't apply, and defaults will fill in.
 - **Rendering the form:** if the host has a question tool, put the 3–4 questions that matter most there (such tools often cap the number of questions), and list the rest as prefilled defaults the user can change in one reply. Without a question tool, send one numbered list with defaults.
 - **Keep recommendations consistent.** Before sending the form, check that each recommended answer fits the others. For example, if checkout or accounts are in scope, don't recommend a stack that makes them hard later.
-- **Canvas question.** If you couldn't detect a drafting canvas (`routing.md`, section 4), add one question: which canvas they'd like the directions on. Options: Claude's built-in design, Open Design (free; I can help set it up), or plain HTML pages.
+- **Canvas question.** If you couldn't detect a drafting canvas (`routing.md`, section 2), add one question: which canvas they'd like the directions on. Options: Claude's built-in design, Open Design (free; I can help set it up), or plain HTML pages.
 - **Skip the form** when the prompt and project already answer it. State your assumptions in one message and continue.
 - One form locks the brief. Don't follow it with a second round of questions; open questions go into the brief as assumptions.

@@ -106,7 +106,9 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 **Adjust for the job:**
 - App and dashboard UI: for 1–4, ask whether the structure comes from this product's data and tasks. Familiar controls are fine.
 - Direct mode: judge 1–4 against the user's spec or reference instead.
-- Upkeep mode: skip 1–4 unless the user asked for a new look.
+- Upkeep mode: skip 1–4 unless the complaint is that it looks generic, or the user asked for a new look.
+
+**When to run it:** before the user first sees a screen, after a medium or large batch, and before handoff. After a small batch (one component), the Playwright checks and visual diff are enough.
 
 ### Then compare
 
@@ -136,5 +138,5 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 ## Easy-to-miss checks
 
 - **Display type at full size.** At the widest breakpoint, look at each display headline up close: letters must not touch or crowd. Too-tight tracking at big sizes is a common miss; loosen it rather than shrinking the type.
-- **Consistency across pages.** The same item must be marked the same way everywhere. For example, if the homepage marks Grove as recommended, the plans page must too; same names, prices and labels on every screen.
+- **Consistency across pages.** The same item must be marked the same way everywhere. For example, if the homepage marks one plan as recommended, the plans page must too; same names, prices and labels on every screen.
 - **Equal-height siblings.** Cards in a row (plans, plants, features) line up at top and bottom, whatever their content length.

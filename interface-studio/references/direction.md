@@ -79,8 +79,8 @@ How to apply them:
 - Document every state of each component (hover, focus, disabled, loading, error, empty), not only the default.
 - **Lint it** with the free DESIGN.md CLI: `npx -y @google/design.md lint DESIGN.md` (Windows: `npx -y -p @google/design.md designmd lint DESIGN.md`). Read the output, not just the exit code: contrast failures are only warnings. It checks this file, not your code.
 - Export tokens with the same CLI (`export --format css-vars`, `css-tailwind` or `dtcg`) instead of hand-copying values.
-- If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`routing.md`, section 4).
-- In implement mode, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 3).
+- If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`canvas.md`).
+- In implement mode, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 2).
 
 ## Choosing the directions
 

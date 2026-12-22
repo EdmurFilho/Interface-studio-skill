@@ -20,7 +20,7 @@ If the user hasn't said what's wrong, ask one question: is the problem that some
 
 ## "You say" → "Reach for"
 
-The refine loop uses this table too. It lives in `routing.md`, section 5.
+The refine loop uses this table too. It lives in `routing.md`, section 3.
 
 ## Rules
 
