@@ -1,0 +1,66 @@
+# Project brief
+
+> The orchestrator owns this file. Experts read it, and the orchestrator merges their results in.
+> Keep each answer short. Write assumptions as "Assumed: …" so the user can correct them.
+
+## Mode
+
+- **Entry mode:** Build / Direct / Upkeep
+- **Delivery:** Implement (real codebase) / Demo (`design/prototype/`)
+- **Baseline target:** e.g. Baseline 2024
+
+## Product
+
+- **What it is, in one sentence:**
+- **Type:** shop / media / marketing / app or tool
+- **Why it's being built (what motivated it):**
+- **Who uses it:**
+- **The one primary action:**
+- **Core features:**
+- **What finished looks like:**
+- **Platforms and breakpoints; dark mode?**
+- **Languages:**
+- **Stack:** detected or chosen
+
+## Feeling and identity
+
+- **Target feeling:** e.g. calm, confident, playful
+- **Existing design system, palette or fonts:**
+- **Tone of voice:**
+- **References:** primary, secondary, and why
+
+## Materials
+
+| Item | Status |
+|---|---|
+| Logo | provided / placeholder |
+| Product photos | provided / placeholder |
+| Copy | provided / placeholder |
+| Other | |
+
+## Optional tools
+
+| Tool | Present? | Suggested? | User's answer |
+|---|---|---|---|
+| Claude built-in design / Open Design | | | |
+| Figma (+ Code Connect) | | | |
+| Chrome DevTools for agents | | | |
+| Design-system linter | | | |
+| Modern Web Guidance | | | |
+| shadcn MCP / Storybook MCP | | | |
+
+## Direction (locked)
+
+- **Chosen direction:** link to `design/directions/`
+- **UI library:** themed from the tokens
+- **Tokens:** `design/tokens/`; DESIGN.md at the project root
+- **Motion motifs:**
+
+## Screens and flows
+
+1. (most important first)
+
+## Log
+
+| Date | Decision or change | Why |
+|---|---|---|
