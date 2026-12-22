@@ -16,6 +16,7 @@
 - **Why it's being built (what motivated it):**
 - **Who uses it:**
 - **The one primary action:**
+- **Must be visible on the first screen:** what the user needs to do that, desktop and phone
 - **Core features:**
 - **What finished looks like:**
 - **Platforms and breakpoints; dark mode?**

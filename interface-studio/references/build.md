@@ -20,6 +20,12 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 ## Layout and hierarchy
 
+**The main task comes first**
+- Before styling, place what the brief lists under "Must be visible on the first screen", at about 1440×900 and 390×844. Everything else fits around it.
+- Put the main action before optional pickers, switches and explanations. The page's idea may surround the action, but never stand in front of it.
+- On app screens, use empty space beside or under a short panel before letting a key list drop below the first screen.
+- Mark problems (late, blocked, overdue, nothing fits) in the list itself, and say what to do next. Don't make the user click to find out.
+
 **The hero**
 - Visitors judge a site in about 50 ms and leave within 3–5 seconds if they're lost. Design the hero first and make it the strongest section.
 - The hero answers four questions: where am I, what do I get, why should I care, what do I do next. Use a specific headline, one CTA and a supporting visual. No eyebrow (the small label above the headline): put that information in the headline or subhead.

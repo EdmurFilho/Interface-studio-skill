@@ -106,22 +106,30 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 9. **Function:** do all flows and states in the screen inventory pass in the Playwright results, including text over moving backgrounds and options changed in a different order, where the page has them?
 10. **Rules:** are the locked tokens and the brand's own rules respected?
 
+*Does the main task come first?* (Read the main task from the brief, then look only at the first screen, desktop and phone.)
+
+11. **In view:** is what the user needs to start the main task there without scrolling? On an app screen, also name any key list, number or status that's pushed below or hidden in a tab, and say whether empty space above could have held it.
+12. **Nothing in the way:** does the main action come before optional pickers, switches and extras, and work without touching them?
+13. **Plain:** can a first-time visitor say what this is and what to do from the headline, the line under it and the button alone? The button names the result ("Book a first visit"), not only the method ("Call").
+14. **Problems shown early:** is anything late, blocked, overdue or impossible marked where the user first sees it, with a next step, rather than only after a click?
+
 **Adjust for the job:**
 - App and dashboard UI: for 1–4, ask whether the structure comes from this product's data and tasks. Familiar controls are fine.
 - Direct mode: judge 1–4 against the user's spec or reference instead.
 - Upkeep mode: skip 1–4 unless the complaint is that it looks generic, or the user asked for a new look.
+- 11–14 apply in every mode. A strong idea doesn't excuse a fail here.
 
 **When to run it:** before the user first sees a screen, after a medium or large batch, and before handoff. After a small batch (one component), the Playwright checks and visual diff are enough.
 
 ### Then compare
 
 - **Against the primary reference:** which one is more specific to its subject, and why?
-- **Against the previous version:** better, same or worse? If it's close, compare again with the order swapped.
+- **Against the previous version:** better, same or worse, and is the main action higher or lower on a phone? If it's close, compare again with the order swapped.
 
 ### Verdict
 
 - **Ship:** everything passes.
-- **Fix:** something in 5–10 fails. List fixes in priority order, with the smallest patch for each.
+- **Fix:** something in 5–14 fails. Fix 11–14 first. List fixes in priority order, with the smallest patch for each.
 - **Rethink:** something in 1–4 fails. Polish can't fix a missing idea: rework the structure or signature element from the locked direction. If the direction itself is the problem, tell the user and offer to reopen it.
 
 ### Detector, after the verdict
