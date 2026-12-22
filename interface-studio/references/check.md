@@ -19,6 +19,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 **Finish**
 - Batch all findings into one fix request, then do a final pass.
+- **When the user reports a bug, reproduce it before fixing it.** If the cause isn't what they described, or you can't reproduce it, say so and ask for the steps instead of claiming a fix.
 - Treat speed, accessibility (alt text, keyboard navigation, WCAG contrast) and SEO as baseline. Compress assets.
 
 ### AI tells to flag
@@ -67,6 +68,8 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
     - a click-through of every flow in the screen inventory, including the empty, error and long-content states
   - Run the whole script as one command, not step by step. Re-run it after every batch of edits, scoped to what changed.
   - **Before capturing:** set reduced motion, or pause animations and videos, and wait for fonts. Still frames of animated or shader backgrounds otherwise make the page look forever unfinished.
+  - **Then check the motion separately**, because paused screenshots hide it. Where text sits over video or animation, let it play and capture the text area at 8 or more evenly spaced moments of the loop, at phone and desktop width. Text must keep its contrast (4.5:1, or 3:1 for large text) against the worst moment. If it fails, put the text on a solid area or darken the background; don't just pick a better frame. For a looping video, also compare the last frame with the first: a visible jump is a fault.
+  - **Options that affect each other** (product builders, filters, plan pickers, multi-step forms): change them in different orders, and go back and change an earlier one. Choices must not reset silently, and totals must match what's shown as selected.
   - **Visual diff:** compare against the screenshots from the last snapshot. Any change on a screen the batch didn't target is a regression; fix it before review.
   - If the browser can't be installed, say so, and fall back to reading the code against `check.md`. Never claim a visual check you didn't run.
 - **Chrome DevTools for agents (an upgrade, when present).** Use it for what Playwright doesn't do well: performance traces (Cloudflare web-perf needs them), the accessibility tree, and live console and network debugging.
@@ -100,7 +103,7 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 6. **Type:** is display type clean at full size, with no touching letters?
 7. **Layout:** no clipping, overlap, uneven gaps or empty image areas, at every width?
 8. **Consistency:** do names, prices, numbers and labels agree on every screen?
-9. **Function:** do all flows and states in the screen inventory pass in the Playwright results?
+9. **Function:** do all flows and states in the screen inventory pass in the Playwright results, including text over moving backgrounds and options changed in a different order, where the page has them?
 10. **Rules:** are the locked tokens and the brand's own rules respected?
 
 **Adjust for the job:**
