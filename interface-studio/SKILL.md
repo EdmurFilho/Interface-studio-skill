@@ -51,7 +51,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 | 2 | **Research** | `research.md` | 3–5 outside references, one from outside the category, written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
 | 3 | **Direction** | `direction.md`, `canvas.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas |
 | 4 | **Lock** | `direction.md`, `libraries.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written and linted; UI library chosen and themed from the tokens. In implement mode, a design-system linter suggested if none is set up (`routing.md`, section 2) |
-| 5 | **Screen inventory** | (none) | User confirmed, in one message, the list of screens and flows (most important first) and the section plan for each main page, both in the brief. A section with no goal of its own is cut |
+| 5 | **Screen inventory** | (none) | User confirmed, in one message, the list of screens and flows (most important first) and the section plan for each main page, both in the brief, with the image list completed to match. A section with no goal of its own is cut |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |
 | 7 | **Self-check** | `check.md` | Independent review passed (or its open failures stated) and detector run, before every review the user sees |
 | 8 | **Review and refine** | `check.md` + `routing.md`, section 3 | User is happy, or the soft limit is reached |

@@ -30,7 +30,7 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
   - the ideal customer
   - the primary action
   - the vibe
-  - existing assets
+  - existing assets (look at the photos, and start the brief's image list from them)
   - references
 - For apps, write a short PRD first, then design one flow at a time. Map each flow before styling it. Check every option list for "other / search" and "skip".
 

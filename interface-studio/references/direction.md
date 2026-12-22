@@ -65,6 +65,16 @@ How to apply them:
 
 **Interactive states by color:** hover slightly lighter, pressed slightly darker, disabled desaturated.
 
+## The image list
+
+Keep it in the brief. Start it in the interview, and complete it with the section plan. It's for the user's own photos as much as for made ones, and it never requires an image generator.
+
+- **Look before you list.** Open every photo provided. Note what it shows, its shape, and any flaw that limits its use (too small, busy where the text goes, wrong light).
+- **Settle the key image first:** the product or hero shot. Match the others to its light, colour and details.
+- **Say what's missing early.** Tell the user which photos to take or find, with subject, angle, light and shape, or suggest a design that doesn't need them.
+- **When there are several candidates,** recommend one, and name its flaws. The user approves.
+- No images planned? Write "none" and carry on. Don't add images just to fill the list.
+
 ## Hero asset pipeline (optional)
 
 1. Propose 3 niche-specific concepts, lead with the distinctive one, and mark one as recommended.
