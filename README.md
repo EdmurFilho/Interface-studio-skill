@@ -137,7 +137,12 @@ interface-studio/
     polish.md     handoff.md   upkeep.md     shared.md
   templates/
     brief.md        the shape of the project brief
+evals/            compare two versions of the skill; not loaded by it
 ```
+
+### Changing the skill
+
+One good run doesn't prove a change helped. [`evals/`](evals/README.md) has three fixed briefs, a run sheet and a script that builds a blind side-by-side page, so you can compare the old and new versions.
 
 ---
 
