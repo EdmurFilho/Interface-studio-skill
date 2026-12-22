@@ -66,6 +66,13 @@
 
 1. (most important first)
 
+### Section plan
+
+One table per main page, in page order. For app screens, a section is a panel or region.
+
+| Section | Its one goal | Actual headline or label | Visual |
+|---|---|---|---|
+
 ## Log
 
 | Date | Decision or change | Why |
