@@ -76,7 +76,7 @@ Every image the pages need. **Must stay the same in all of them:** (product deta
 
 ### Section plan
 
-One table per main page, in page order. For app screens, a section is a panel or region.
+One table per main page, in page order. For app screens, a section is a panel or region. Everything under "Must be visible on the first screen" belongs to the first section; mark where the first screen ends on desktop and phone.
 
 | Section | Its one goal | Actual headline or label | Visual |
 |---|---|---|---|
