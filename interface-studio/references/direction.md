@@ -69,7 +69,7 @@ How to apply them:
 
 Keep it in the brief. Start it in the interview, and complete it with the section plan. It's for the user's own photos as much as for made ones, and it never requires an image generator.
 
-- **Look before you list.** Open every photo provided. Note what it shows, its shape, and any flaw that limits its use (too small, busy where the text goes, wrong light).
+- **Look before you list.** Open every photo provided. Note what it shows, its shape, and any flaw that limits its use (too small, busy where the text goes, wrong light). A provided photo with no such flaw counts as approved.
 - **Settle the key image first:** the product or hero shot. Match the others to its light, colour and details.
 - **Say what's missing early.** Tell the user which photos to take or find, with subject, angle, light and shape, or suggest a design that doesn't need them.
 - **When there are several candidates,** recommend one, and name its flaws. The user approves.
