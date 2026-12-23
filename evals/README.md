@@ -34,8 +34,6 @@ claude -p "$(cat /path/to/evals/briefs/1-landing.md)" \
 
 `--setting-sources project` leaves out your global skills, and `run.json` ends up with `total_cost_usd`, `num_turns` and `duration_ms`. Check the first run used the right copy by asking the agent for the path of the skill it loaded. Do one pilot run first: its cost times the number of runs is your budget.
 
-To see which rules shaped a run, add `--audit` to the prompt. It uses extra tokens, so use it on both versions or neither when you compare cost. The agent writes the audit itself: check it against the session's tool calls before trusting it.
-
 ## 3. Record
 
 Add one line per run to `results.csv`:

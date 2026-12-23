@@ -99,9 +99,9 @@ Keep it in the brief. Start it in the interview, and complete it with the sectio
 1. **Write 7 one-line ideas** from the audience's world and the product's own story: places, objects, habits, tools, words. "Prices are written up like a workshop job card" is an idea; "warm and minimal" is not.
 2. **Cross out** the category default (`design/research/references.md`, "Usual patterns in this category") and its obvious opposite. If most sites are soft and green, stark black is just the second guess.
 3. **Swap test:** would the idea still work for an unrelated brand? Cross it out, or make it specific.
-4. **Same-answer test:** would you give this answer to any similar brief? Then change it, and note what you changed.
+4. **Same-answer test:** would you give this answer to any similar brief? Then change it.
 5. **Main-task test:** does the idea help someone understand the offer or do the main task sooner? If it only decorates, or puts a step before the main action, rework it.
-6. **Pick 4** and write them in the brief under "Ideas considered", with the ones you dropped and why.
+6. **Pick 4** and list them in the brief under "Ideas considered", with the ones you dropped. Weigh the ideas yourself; the brief records only the outcome.
 
 **Then make them different.** Any two directions must differ on at least 3 of these 6: layout, type, colour, imagery, voice, signature element. If two are too close, replace one. The brand kit may fix some of these (often type and colour); then differ on 3 of the rest. Options that differ only in colour aren't real choices.
 

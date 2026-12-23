@@ -8,7 +8,6 @@
 - **Entry mode:** Build / Direct / Upkeep
 - **Delivery:** Implement (real codebase) / Demo (`design/prototype/`)
 - **Baseline target:** e.g. Baseline 2024
-- **Flags:** none / `--audit`
 
 ## Product
 
@@ -60,8 +59,8 @@ Every image the pages need. **Must stay the same in all of them:** (product deta
 
 ## Ideas considered
 
-| Idea, in one line | Kept or dropped | Why |
-|---|---|---|
+| Idea, in one line | Kept or dropped |
+|---|---|
 
 ## Direction (locked)
 
