@@ -8,7 +8,6 @@
 - **Entry mode:** Build / Direct / Upkeep
 - **Delivery:** Implement (real codebase) / Demo (`design/prototype/`)
 - **Baseline target:** e.g. Baseline 2024
-- **Flags:** none / `--audit`
 
 ## Product
 
