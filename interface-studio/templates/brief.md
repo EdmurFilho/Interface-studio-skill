@@ -35,9 +35,16 @@
 | Item | Status |
 |---|---|
 | Logo | provided / placeholder |
-| Product photos | provided / placeholder |
 | Copy | provided / placeholder |
 | Other | |
+
+### Image list
+
+Every image the pages need. **Must stay the same in all of them:** (product details, place, light, colour grade)
+
+| Image | Section and purpose | Shape | Source | Status |
+|---|---|---|---|---|
+| (the key image first) | | e.g. 16:9, 4:5 on phones | user's photo / to shoot / drawn / generated | needed / to approve / approved / placeholder |
 
 ## Optional tools
 
@@ -66,6 +73,13 @@
 ## Screens and flows
 
 1. (most important first)
+
+### Section plan
+
+One table per main page, in page order. For app screens, a section is a panel or region. Everything under "Must be visible on the first screen" belongs to the first section; mark where the first screen ends on desktop and phone.
+
+| Section | Its one goal | Actual headline or label | Visual |
+|---|---|---|---|
 
 ## Log
 

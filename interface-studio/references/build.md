@@ -4,6 +4,11 @@ Load when the build phase starts. Part of the frontend design skill; the orchest
 
 Conversion figures quoted from creators are unverified claims. Contrast follows WCAG: 4.5:1 for normal text, 3:1 for large text (AA).
 
+## Before the first screen
+
+- Build from the section plan in the brief: its order, goals, headlines and visuals. If something has to change, update the plan and tell the user.
+- Use only images marked approved in the image list. If one isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
+
 ## Components
 - **Radius:** one radius for small components. Never three radii in one card.
 - **Buttons:** horizontal padding ≈ 2× vertical. Define primary and secondary button styles and two link styles before building screens.
