@@ -53,8 +53,8 @@
 
 ## Ideas considered
 
-| Idea, in one line | Kept or dropped | Why |
-|---|---|---|
+| Idea, in one line | Kept or dropped |
+|---|---|
 
 ## Direction (locked)
 
