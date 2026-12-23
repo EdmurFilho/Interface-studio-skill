@@ -110,10 +110,15 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 13. **Plain:** can a first-time visitor say what this is and what to do from the headline, the line under it and the button alone? The button names the result ("Book a first visit"), not only the method ("Call").
 14. **Problems shown early:** is anything late, blocked, overdue or impossible marked where the user first sees it, with a next step, rather than only after a click?
 
+*Does it meet the bar?* (Answer this last.)
+
+15. **Quality bar:** would a client who paid for the standard in the brief's "Quality bar" (by default, a $10k website from a professional studio) accept this as finished work? If yes, point to the part that shows it best. If no, name only the single weakest part; if any of 11–14 failed, it's one of those. Judge the care and finish of what was asked for: a missing extra, or a quiet or inexpensive look, is never a reason to fail.
+
 **Adjust for the job:**
 - App and dashboard UI: for 1–4, ask whether the structure comes from this product's data and tasks. Familiar controls are fine.
 - Direct mode: judge 1–4 against the user's spec or reference instead.
 - Upkeep mode: skip 1–4 unless the complaint is that it looks generic, or the user asked for a new look.
+- 15: in upkeep mode, judge only what was changed. If the brief has no Quality bar, use the default.
 - 11–14 apply in every mode. A strong idea doesn't excuse a fail here.
 
 **When to run it:** before the user first sees a screen, after a medium or large batch, and before handoff. After a small batch (one component), the Playwright checks and visual diff are enough.
@@ -126,7 +131,7 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 ### Verdict
 
 - **Ship:** everything passes.
-- **Fix:** something in 5–14 fails. Fix 11–14 first. List fixes in priority order, with the smallest patch for each.
+- **Fix:** something in 5–15 fails. Start with the part named in 15, then the rest of 11–14. List fixes in priority order, with the smallest patch for each.
 - **Rethink:** something in 1–4 fails. Polish can't fix a missing idea: rework the structure or signature element from the locked direction. If the direction itself is the problem, tell the user and offer to reopen it.
 
 ### Detector, after the verdict

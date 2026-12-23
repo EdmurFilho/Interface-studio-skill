@@ -6,8 +6,9 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 ## Before the first screen
 
+- Reread the Quality bar in the brief. It asks for more care in what's planned, not for more sections or effects.
 - Build from the section plan in the brief: its order, goals, headlines and visuals. If something has to change, update the plan and tell the user.
-- Use only images marked approved in the image list. If one isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
+- Use only images marked approved in the image list. If one is missing, get it as `images.md` describes. If it still isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
 
 ## Components
 - **Radius:** one radius for small components. Never three radii in one card.

@@ -9,6 +9,20 @@
 - **Delivery:** Implement (real codebase) / Demo (`design/prototype/`)
 - **Baseline target:** e.g. Baseline 2024
 
+## Quality bar
+
+**The work should be on par with a $10k website (or app) from a professional studio.** That describes the level of care and finish. It isn't the budget, a price or a visual style, and it's never mentioned on the page.
+
+You can see it in five things:
+
+1. **One memorable idea** that comes from this brand.
+2. **Images that belong to this brand** and look like one set, or a design that's complete without any.
+3. **Copy that only fits this brand.**
+4. **Finished details at every screen size:** type, spacing, alignment and states, on phones as much as on desktop.
+5. **Nothing that looks like a template.**
+
+Reach it by finishing what was asked for, not by adding to it: no extra pages, sections or effects. A plain, quiet or inexpensive-looking brand can meet it in full.
+
 ## Product
 
 - **What it is, in one sentence:**
@@ -42,9 +56,11 @@
 
 Every image the pages need. **Must stay the same in all of them:** (product details, place, light, colour grade)
 
-| Image | Section and purpose | Shape | Source | Status |
-|---|---|---|---|---|
-| (the key image first) | | e.g. 16:9, 4:5 on phones | user's photo / to shoot / drawn / generated | needed / to approve / approved / placeholder |
+**Shot** is one line: subject, angle, light, background.
+
+| Image | Section and purpose | Shot | Shape | Source | Status |
+|---|---|---|---|---|---|
+| (the key image first) | | | e.g. 16:9, 4:5 on phones | user's photo / to shoot / drawn / generated (tool) / stock (link) | needed / to approve / approved / placeholder |
 
 ## Optional tools
 
@@ -56,6 +72,8 @@ Every image the pages need. **Must stay the same in all of them:** (product deta
 | Design-system linter | | | |
 | Modern Web Guidance | | | |
 | shadcn MCP / Storybook MCP | | | |
+| Image tool (which one) | | | |
+| Codex for images (`codex exec`) | | asked: yes / no | yes, for how many images / no |
 
 ## Ideas considered
 
