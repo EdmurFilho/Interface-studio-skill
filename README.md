@@ -29,6 +29,14 @@ Interview → Research → Direction → Lock → Screens → Build → Self-che
 
 It also has two shorter entry modes: **Direct**, when you already have a detailed spec or a reference to match, and **Upkeep**, for improving an existing UI without replacing its system.
 
+### Optional: see why it did what it did
+
+Add `--audit` to your first message:
+
+> Use interface-studio to build a landing page for my bakery. --audit
+
+The agent then keeps `design/audit.md`: every file, expert, tool and reference it consulted, why, what that changed, and what it skipped. It costs some extra usage, so it's meant for testing and debugging the skill. Without the flag, nothing is recorded.
+
 ### How it keeps usage down
 
 - Only the current phase's rules are loaded, not the whole skill.
