@@ -59,9 +59,9 @@ Codex (OpenAI's coding agent) comes with an image skill called `$imagegen`. It n
 
 **2. Ask before the first run in each project.** Finding Codex isn't permission to run it. Fill this in:
 
-> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …].
+> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …]. Images it makes may be sent back to OpenAI too, to correct them or to match the others to them.
 
-- **Yes:** it covers that number of images, up to 3 tries each. Ask again if you need more images or want to send other photos.
+- **Yes:** it covers that number of images, up to 3 tries each, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
 - **No, or nobody is there to answer:** go to stock photos.
 - Permission already given in the user's request counts as a yes, within any limit it sets.
 - Record the answer in the brief under "Optional tools", and don't ask again after a no.

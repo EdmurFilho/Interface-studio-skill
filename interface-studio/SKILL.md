@@ -110,14 +110,14 @@ How you handle them:
 Delegate only tasks that are independent, have a clear output and produce messy intermediate work:
 - **Research:** one subagent per group of references.
 - **Direction samples:** one per direction.
-- **Self-check:** one reviewer that didn't build the screens. It gets only the inputs listed in `check.md`, never your reasoning.
+- **Self-check:** one reviewer that didn't build the screens. It gets only the inputs listed in `check.md`, never your reasoning. This is the one task that always needs someone else: without subagents, use the other options in `check.md`, "Who reviews".
 - **Building screens:** one per screen, but only after the tokens are locked.
 
 How to run them:
 - Each subagent gets the brief and one task.
 - Each returns a file in the agreed folder, plus a 3-line summary. You merge the results.
 - Run 3–4 at most in parallel.
-- If subagents aren't available, run the same steps one after another.
+- If subagents aren't available, run the same steps one after another, except the self-check.
 
 Keep these with you: choosing the direction, talking to the user, and merging results.
 

@@ -65,6 +65,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - Keep one script per check in `design/checks/`:
     - screenshots of every screen at each breakpoint (e.g. 375, 768, 1280, 1920)
     - a click-through of every flow in the screen inventory, including the empty, error and long-content states
+    - floating elements: at 1280×800, 1440×900 and 390×844, scroll each page a quarter screen at a time and run `scripts/covered-text.js` (in this skill's folder) at each step. Save a screenshot wherever it finds something, for the reviewer
   - Run the whole script as one command, not step by step. Re-run it after every batch of edits, scoped to what changed.
   - **Before capturing:** set reduced motion, or pause animations and videos, and wait for fonts. Still frames of animated or shader backgrounds otherwise make the page look forever unfinished.
   - **Visual diff:** compare against the screenshots from the last snapshot. Any change on a screen the batch didn't target is a regression; fix it before review.
@@ -82,7 +83,10 @@ Agents reliably overrate their own work, so the builder never judges its own scr
 
 - Use a fresh subagent that didn't build the screens. Give it **only** the brief, `design/research/references.md`, the chosen direction, the screenshots (one per screen-height section, desktop and mobile, plus the previous version if there is one) and the Playwright results.
 - **Never pass on the builder's reasoning**, its opinion of the result, or detector findings. They anchor the reviewer.
-- No subagents? Do the review yourself from the screenshots, not the code, and tell the user: "I reviewed my own work; no independent reviewer was available."
+- **No subagents?** Use the first of these that's available. Settle it before the first build, not when the review is due:
+  1. A fresh, separate run of the same agent, if its command line is available (for example `claude -p` in Claude Code). Give it the same inputs as files, and the questions below. Tell the user first, because it adds usage.
+  2. The user opens a new chat. Save the inputs and questions in `design/checks/review/` and give them one line to paste.
+- **Only if neither works,** review it yourself from the screenshots, not the code. Then the verdict can't be Ship. Tell the user: "I reviewed my own work; no independent reviewer was available," and name the parts they should look at first.
 
 ### What the reviewer answers
 
@@ -97,9 +101,9 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 *Does it work?*
 
 5. **Hierarchy:** on every screen, is one thing clearly first, and is it the right thing?
-6. **Type:** is display type clean at full size, with no touching letters?
-7. **Layout:** no clipping, overlap, uneven gaps or empty image areas, at every width?
-8. **Consistency:** do names, prices, numbers and labels agree on every screen?
+6. **Type:** is display type clean at full size, with no touching letters? Can the text inside every product screenshot or mockup be read at the size it's shown?
+7. **Layout:** no clipping, overlap, uneven gaps or empty image areas, at every width? Does any floating button or panel cover headings, text, data or controls while scrolling?
+8. **Consistency:** do names, prices, numbers and labels agree on every screen? Count what's shown: if the page says six items, are there six, or does it say why fewer are visible ("3 of 6")?
 9. **Function:** do all flows and states in the screen inventory pass in the Playwright results?
 10. **Rules:** are the locked tokens and the brand's own rules respected?
 
@@ -152,4 +156,5 @@ Yes or no to each question, naming the element or screenshot that proves it. **A
 
 - **Display type at full size.** At the widest breakpoint, look at each display headline up close: letters must not touch or crowd. Too-tight tracking at big sizes is a common miss; loosen it rather than shrinking the type.
 - **Consistency across pages.** The same item must be marked the same way everywhere. For example, if the homepage marks one plan as recommended, the plans page must too; same names, prices and labels on every screen.
+- **Readable screenshots.** Text inside a product screenshot or mockup that visitors are meant to read must be readable at the size it's shown, on desktop and phone: about 12px or more on screen. Otherwise crop to the part that matters, or rebuild it as real interface.
 - **Equal-height siblings.** Cards in a row (plans, plants, features) line up at top and bottom, whatever their content length.

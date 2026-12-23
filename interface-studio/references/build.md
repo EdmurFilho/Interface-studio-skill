@@ -8,6 +8,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 - Reread the Quality bar in the brief. It asks for more care in what's planned, not for more sections or effects.
 - Build from the section plan in the brief: its order, goals, headlines and visuals. If something has to change, update the plan and tell the user.
+- Settle who will review the work, because it can't be you: read "Who reviews, and what they get" in `check.md` and note the reviewer in the brief.
 - Use only images marked approved in the image list. If one is missing, get it as `images.md` describes. If it still isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
 
 ## Components
@@ -59,10 +60,14 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - minor actions show on hover, with tooltips
 - Progressive disclosure: summary first, detail on demand. Use "Load more" rather than infinite scroll so the footer stays reachable.
 
+**Floating elements**
+- A floating button or panel never sits over headings, text, data or controls, at any scroll position. Put it in an empty margin, make it a solid full-width bar with space reserved for it, or hide it where it would cover something.
+- Hide a floating CTA while the same action is already on screen.
+
 **Imagery**
 - Use images from the user's domain. Every image needs a purpose.
 - Color-grade images to the palette.
-- Use real avatars and real, edited product screenshots. No stock smiling people, no initials avatars.
+- Use real avatars and real, edited product screenshots, cropped so their text is readable. No stock smiling people, no initials avatars.
 - Text over images: a gradient into a readable area, or a dark overlay.
 
 **Sections**
