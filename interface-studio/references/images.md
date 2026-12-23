@@ -28,9 +28,26 @@ A design that works without the image is also a good answer. Suggest it when sou
 - **Write the shot first.** Every image to be made or found has a one-line shot description in the image list: subject, angle, light, background, and where text will sit.
 - **Key image first.** Make it alone and show it. Once the user approves it, make the others to match its light, colour and style, giving it to the tool as a reference image where possible.
 - **When to start:** after the direction is picked. If the directions can't be judged without a photo, make one draft key image and use it in all four samples.
-- **At most 3 tries per image.** Change one thing per try. After the third, use the best one if it's good enough, otherwise move to the next source.
-- **Look at every result at full size** before using it: hands, text, logos, repeated details, and whether it matches the shot description. Never put headlines, prices or interface text inside an image.
+- **Judge every image, and ask for adjustments** (next section). Never put headlines, prices or interface text inside an image.
 - **Save** finals in the project's own asset folder (`design/prototype/assets/` in demo mode), sized and compressed for the web, and update the image list. Prompts and rejected tries stay in `design/images/`.
+
+## Judge each image, then adjust
+
+Open every generated image yourself, at full size, before you use it or show it to the user. If you can't view images, say so and let the user judge them.
+
+It's ready when all of these are true:
+
+1. **It's the shot you asked for:** subject, angle, light, background, and clear space where the text goes.
+2. **It matches the key image** in light, colour and style, and looks right for the brand.
+3. **It has no visible faults:** wrong hands or faces, garbled text, invented logos, impossible objects, repeated or melted details.
+4. **It doesn't look generic:** it wouldn't suit any other brand just as well.
+5. **It works on the page:** check it in place, at its desktop and phone crops.
+
+**If something fails, ask the tool for a specific adjustment.** Give it the image back and name the one thing to change and what must stay: "Move the light to the left and keep everything else the same", not "make it better". If the whole shot is wrong, rewrite the shot description and start again.
+
+**At most 3 tries per image,** counting the first. After the third, use the best one only if it has no visible faults; otherwise move to the next source. In the image list, record only the outcome: kept, adjusted or replaced.
+
+Judge stock photos the same way. You can't adjust those, so pick another one.
 
 ## Codex
 
@@ -72,8 +89,9 @@ cat design/images/prompts/<name>.md | codex exec -s workspace-write -C design/im
 
 - **Pipe the prompt in, as shown.** Inside double quotes the shell would swallow `$imagegen`. In Windows PowerShell, keep the prompt file to plain ASCII characters.
 - **To match the key image,** add `-i <full path to the image>` at the very end of the command, and say in the prompt what to copy from it.
+- **To adjust an image,** attach it the same way, and make the prompt: the one change, what must stay the same, and a new file name (`<name>-v2.png`).
 - **Not a git repository?** Add `--skip-git-repo-check` before `-C`.
 - Never use the options that turn off Codex's sandbox or approvals.
 - Allow several minutes per image.
 
-**4. Check the result.** Success means the file exists and you've looked at it, not that Codex said so. If it isn't in `design/images/`, look in Codex's own `generated_images` folder (inside `~/.codex` by default) and copy it. If Codex reports a usage limit or has no image tool, tell the user in one line and move to the next source. Don't keep retrying.
+**4. Check the result.** Success means the file exists and passes "Judge each image" above, not that Codex said so. If it isn't in `design/images/`, look in Codex's own `generated_images` folder (inside `~/.codex` by default) and copy it. If Codex reports a usage limit or has no image tool, tell the user in one line and move to the next source. Don't keep retrying.
