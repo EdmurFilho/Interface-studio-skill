@@ -13,6 +13,14 @@ You are the orchestrator. You run the workflow, keep the shared brief, and call 
 
 If the user asks to set up, install or update this skill, or hands you this folder to set up, follow `SETUP.md` instead of the workflow below.
 
+## Flags
+
+Look for flags once, in the user's first message. They're off unless the user wrote them; if there are none, ignore this section and don't mention it.
+
+- `--audit`: load `references/audit.md` before anything else and follow it to the end. "With the audit flag on" counts too; a request to audit a page or an interface doesn't.
+
+Write any active flag in the brief, under "Mode".
+
 ## Files
 
 - `routing.md`: which expert, library or optional tool to call, and when. Load it at session start and keep it.
@@ -20,7 +28,7 @@ If the user asks to set up, install or update this skill, or hands you this fold
 - `references/shared.md`: caveats and source conflicts. Read once at session start.
 - `templates/brief.md`: the shape of the project brief.
 
-**After the conversation is compacted or summarized, reread `routing.md`, `design/brief.md` and the current phase's file before continuing.** Files you read earlier aren't restored for you.
+**After the conversation is compacted or summarized, reread `routing.md`, `design/brief.md` and the current phase's file before continuing** (and `references/audit.md`, if the brief lists that flag)**.** Files you read earlier aren't restored for you.
 - `SETUP.md`: how to install everything this skill uses. Read it only when asked to set up.
 
 Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only for orientation.
@@ -131,6 +139,7 @@ design/
   research/       mood board, reference notes
   directions/     the samples; mark the chosen one
   checks/         Playwright scripts and screenshots
+  audit.md        only with --audit
   snapshots/      one per edit batch
   handoff/        data contract, component map, states, README
   prototype/      demo mode only
