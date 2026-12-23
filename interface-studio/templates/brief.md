@@ -8,6 +8,7 @@
 - **Entry mode:** Build / Direct / Upkeep
 - **Delivery:** Implement (real codebase) / Demo (`design/prototype/`)
 - **Baseline target:** e.g. Baseline 2024
+- **Flags:** none / `--audit`
 
 ## Product
 
@@ -16,6 +17,7 @@
 - **Why it's being built (what motivated it):**
 - **Who uses it:**
 - **The one primary action:**
+- **Must be visible on the first screen:** what the user needs to do that, desktop and phone
 - **Core features:**
 - **What finished looks like:**
 - **Platforms and breakpoints; dark mode?**
@@ -49,9 +51,15 @@
 | Modern Web Guidance | | | |
 | shadcn MCP / Storybook MCP | | | |
 
+## Ideas considered
+
+| Idea, in one line | Kept or dropped | Why |
+|---|---|---|
+
 ## Direction (locked)
 
 - **Chosen direction:** link to `design/directions/`
+- **Its idea in one sentence, and its signature element:**
 - **UI library:** themed from the tokens
 - **Tokens:** `design/tokens/`; DESIGN.md at the project root
 - **Motion motifs:**

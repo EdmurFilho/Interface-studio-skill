@@ -20,9 +20,9 @@ Load when the direction phase starts, and again when locking tokens. Part of the
   - Dashboards and mobile: ∛φ ≈ 1.174.
 - **Fluid sizing:** use `clamp(min, preferred, max)`, interpolating between a 320px and a 1920px viewport.
 - **Line-height:** about 150% for body text, 110–130% for headings. Increase it for small text and long lines.
-- **Letter-spacing:** start large headings at −1% to −2% and tune by eye for the font: high-contrast or optical serifs (Fraunces, Instrument Serif) usually need less tightening than geometric sans. Letters must never touch at the largest size. Loosen small text.
+- **Letter-spacing:** start large headings at −1% to −2% and tune by eye for the font: high-contrast or optical serifs usually need less tightening than geometric sans. Letters must never touch at the largest size. Loosen small text.
 - **Limits:** landing pages use 6 font sizes at most. Dashboards rarely go above 24px. Mobile body text is larger, around 17px on iOS.
-- **Fonts:** 1–2 families is standard and 3 is the maximum. Pick the headline font first as the anchor, then pair it for contrast in width or style. Never pair near-duplicates. Readability beats personality: headings may carry character, body text should disappear. No display or handwritten fonts for small text.
+- **Fonts:** 1–2 families is standard and 3 is the maximum. Pick the headline font first as the anchor, then pair it for contrast in width or style. Never pair near-duplicates. Unless the brand kit asks for them, skip the faces AI reaches for by default: Inter, Roboto, Geist, Space Grotesk, Plus Jakarta Sans, Fraunces, Instrument Serif. Readability beats personality: headings may carry character, body text should disappear. No display or handwritten fonts for small text.
 - **Hierarchy within text:** use distinct weight and opacity steps, about 100% for primary text and 40–70% for secondary. Avoid ultra-thin and ultra-black weights in body text.
 - AI guesses fonts badly from images. Name the matching font explicitly.
 
@@ -77,15 +77,27 @@ How to apply them:
 
 - Write the locked direction as `DESIGN.md`, following Google's open DESIGN.md spec. Include the reasoning, not just the values, so any agent can follow it.
 - Document every state of each component (hover, focus, disabled, loading, error, empty), not only the default.
-- If the DESIGN.md CLI is available, export tokens to Tailwind or W3C design tokens instead of hand-copying values.
-- If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`routing.md`, section 4).
-- In implement mode with a React design system, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 3).
+- **Lint it** with the free DESIGN.md CLI: `npx -y @google/design.md lint DESIGN.md` (Windows: `npx -y -p @google/design.md designmd lint DESIGN.md`). Read the output, not just the exit code: contrast failures are only warnings. It checks this file, not your code.
+- Export tokens with the same CLI (`export --format css-vars`, `css-tailwind` or `dtcg`) instead of hand-copying values.
+- If Figma is connected, the drafts live in Figma. Read the user's edits back before locking (`canvas.md`).
+- In implement mode, this is the moment to suggest a design-system linter, if one isn't already set up (`routing.md`, section 2).
 
-## Direction picker (from Open Design)
+## Choosing the directions
 
-- Offer **4 directions** by default. Make them differ on three axes at once: **visual** (look), **structural** (layout) and **tonal** (voice and feel). Options that differ only in colour aren't real choices.
+**Ideas first, in text. Draw nothing until these steps are done:**
+
+1. **Write 7 one-line ideas** from the audience's world and the product's own story: places, objects, habits, tools, words. "Prices are written up like a workshop job card" is an idea; "warm and minimal" is not.
+2. **Cross out** the category default (`design/research/references.md`, "Usual patterns in this category") and its obvious opposite. If most sites are soft and green, stark black is just the second guess.
+3. **Swap test:** would the idea still work for an unrelated brand? Cross it out, or make it specific.
+4. **Same-answer test:** would you give this answer to any similar brief? Then change it, and note what you changed.
+5. **Main-task test:** does the idea help someone understand the offer or do the main task sooner? If it only decorates, or puts a step before the main action, rework it.
+6. **Pick 4** and write them in the brief under "Ideas considered", with the ones you dropped and why.
+
+**Then make them different.** Any two directions must differ on at least 3 of these 6: layout, type, colour, imagery, voice, signature element. If two are too close, replace one. The brand kit may fix some of these (often type and colour); then differ on 3 of the rest. Options that differ only in colour aren't real choices.
+
+**The 4 directions:**
 - **Three grounded directions** build on the research: the primary reference and the brand kit, each with its own idea.
-- **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a plant subscription: plans shown as shop tags hanging on a rail, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
+- **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a bike repair service: prices as a filled-in workshop job card, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
 - **Never spend a slot on a deliberately generic option** ("the usual", "the safe one"). The grounded directions are already familiar enough.
 - Present them as cards the user picks from (or mixes), with one line on what each is good for.
 

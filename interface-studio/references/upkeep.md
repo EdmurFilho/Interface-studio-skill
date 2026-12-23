@@ -10,7 +10,8 @@ If the user hasn't said what's wrong, ask one question: is the problem that some
 
 | Problem | Call |
 |---|---|
-| Looks bad or generic | impeccable critique + audit, then taste-skill |
+| Looks generic | Questions 1–4 of the review in `check.md`. If they fail, tell the user it needs a new direction, not polish, and offer to choose one (`direction.md`) |
+| Looks bad, but the idea is right | The full review in `check.md`, plus impeccable audit |
 | Motion is bad | improve-animations (Emil) |
 | Motion is missing | find-animation-opportunities (Emil) |
 | Too much motion | remove-animations (Emil) |
@@ -19,10 +20,11 @@ If the user hasn't said what's wrong, ask one question: is the problem that some
 
 ## "You say" → "Reach for"
 
-The refine loop uses this table too. It lives in `routing.md`, section 5.
+The refine loop uses this table too. It lives in `routing.md`, section 3.
 
 ## Rules
 
 - **Read first.** Before changing anything, read the existing tokens, components and `DESIGN.md`. Extend the system; don't replace it.
+- **Keep the main task easy.** A new look must not push the main action lower, add a step before it, or make the headline harder to understand than a plain one.
 - **Snapshot.** Take one before each batch of fixes, so it can be rolled back.
 - **Check.** Run the self-check from `check.md` after each batch, scoped to what changed.

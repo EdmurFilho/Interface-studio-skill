@@ -10,8 +10,7 @@ Load when the polish phase starts. Part of the frontend design skill; the orches
 
 **Delight**
 - Predictable structure, small deliberate surprises.
-- Each decorative element gets its own entrance instead of a generic fade.
-- Animate key words in headlines; about 80% of a typical site is text.
+- One orchestrated moment per page, such as the hero's entrance, beats effects scattered everywhere. No fade-and-slide-up on every section. Decoration stays still or fades quietly.
 - In repeated-use products, give small wins a bounce, glow or sparkle, and show streaks and progress.
 - In high-stakes domains (finance, health), polish and motion signal trust.
 

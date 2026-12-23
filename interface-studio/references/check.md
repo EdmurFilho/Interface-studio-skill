@@ -23,6 +23,15 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 ### AI tells to flag
 
+**If the user's brand kit requires one of these, it isn't a fault.** Keep it, and make the layout, imagery and idea carry the difference instead.
+
+**Today's default looks** (each reads as AI-made, whatever the subject)
+- A cream or beige background with a high-contrast serif and a terracotta or clay accent.
+- Near-black with a single acid-green or orange-red accent.
+- A newspaper look: hairline rules, dense columns, no radius.
+- The SaaS card kit: rounded cards, soft shadows and an icon tile above each heading.
+- Template labels: an all-caps, letter-spaced eyebrow above headings, 01 / 02 / 03 on things that aren't a sequence, "A · B · C" strings, an arrow after every link.
+
 **Type and color**
 - One default font everywhere.
 - An indigo-to-violet gradient, or any decorative gradient.
@@ -33,7 +42,7 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 **Layout and components**
 - Exactly three identical feature cards.
 - Mixed radii, nested cards, cards with both fill and stroke.
-- Black borders, stray dividers, uneven gaps between sections.
+- Black borders, a coloured stripe down one side of a card, stray dividers, uneven gaps between sections.
 - Sections stitched from unrelated templates.
 - Everything equally big.
 
@@ -45,8 +54,8 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 **Behavior and data**
 - A ghost button as the primary CTA.
-- Duplicated KPIs; pretty but unreadable charts.
-- Generic fade-ins.
+- Invented metrics, a row of big numbers, duplicated KPIs; pretty but unreadable charts.
+- Generic fade-ins, numbers that count up on load.
 - A tour modal for onboarding.
 - Missing tooltips, empty states or hover states.
 
@@ -65,24 +74,77 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 - **Storybook MCP**, when present: run the story tests (interaction and accessibility) and fix failures before review.
 - Never report a check as done when its tool was missing. Say what was checked, and how.
 
-## Critique rubric (from Open Design's critique skill)
+## Independent review
 
-Score each review on 5 dimensions, 0–10 each:
+Agents reliably overrate their own work, so the builder never judges its own screens. Do this review silently, before the user sees them.
 
-1. **Philosophy:** does it express the locked direction and the brief's intent?
-2. **Visual hierarchy:** is the one thing that matters most clearly first?
-3. **Detail:** spacing, type, states, alignment, the AI tells.
-4. **Functionality:** flows work, states exist, accessible, responsive.
-5. **Innovation:** is anything memorable, or is it a template? Score it against the primary reference and the "usual patterns" list, not against generic sites: if the page uses most of those patterns unchanged, Innovation is 6 at most.
+### Who reviews, and what they get
 
-Rules:
-- **Don't grade-inflate.** An average above 8 is suspicious; recheck before reporting it.
-- **Fixes come with the scores:** list what to fix, in priority order, with the smallest patch for each.
-- **Let the user see the work first.** Don't present a critique of a screen in the same turn you first show it; self-critique silently before showing, or critique on request.
-- **Converge, don't loop.** In the refine loop: critique → smallest useful patch → re-critique. Stop when the scores stop improving or the round limit is hit, then give a short diff summary of what changed.
+- Use a fresh subagent that didn't build the screens. Give it **only** the brief, `design/research/references.md`, the chosen direction, the screenshots (one per screen-height section, desktop and mobile, plus the previous version if there is one) and the Playwright results.
+- **Never pass on the builder's reasoning**, its opinion of the result, or detector findings. They anchor the reviewer.
+- No subagents? Do the review yourself from the screenshots, not the code, and tell the user: "I reviewed my own work; no independent reviewer was available."
+
+### What the reviewer answers
+
+Yes or no to each question, naming the element or screenshot that proves it. **An answer without evidence counts as a fail.** There are no 0–10 scores.
+
+*Is it this brand's?*
+1. **Not swappable:** cover the logo and change the name. Would the page be wrong for an unrelated brand? If it would still work, this fails.
+2. **Has an idea:** can you state the page's idea in one sentence, and point to the element that carries it?
+3. **Follows the direction:** is the chosen direction's signature element visible in the first screen?
+4. **Breaks from the category:** are fewer than half of the "usual patterns" used unchanged? List the ones you see.
+
+*Does it work?*
+
+5. **Hierarchy:** on every screen, is one thing clearly first, and is it the right thing?
+6. **Type:** is display type clean at full size, with no touching letters?
+7. **Layout:** no clipping, overlap, uneven gaps or empty image areas, at every width?
+8. **Consistency:** do names, prices, numbers and labels agree on every screen?
+9. **Function:** do all flows and states in the screen inventory pass in the Playwright results?
+10. **Rules:** are the locked tokens and the brand's own rules respected?
+
+*Does the main task come first?* (Read the main task from the brief, then look only at the first screen, desktop and phone.)
+
+11. **In view:** is what the user needs to start the main task there without scrolling? On an app screen, also name any key list, number or status that's pushed below or hidden in a tab, and say whether empty space above could have held it.
+12. **Nothing in the way:** does the main action come before optional pickers, switches and extras, and work without touching them?
+13. **Plain:** can a first-time visitor say what this is and what to do from the headline, the line under it and the button alone? The button names the result ("Book a first visit"), not only the method ("Call").
+14. **Problems shown early:** is anything late, blocked, overdue or impossible marked where the user first sees it, with a next step, rather than only after a click?
+
+**Adjust for the job:**
+- App and dashboard UI: for 1–4, ask whether the structure comes from this product's data and tasks. Familiar controls are fine.
+- Direct mode: judge 1–4 against the user's spec or reference instead.
+- Upkeep mode: skip 1–4 unless the complaint is that it looks generic, or the user asked for a new look.
+- 11–14 apply in every mode. A strong idea doesn't excuse a fail here.
+
+**When to run it:** before the user first sees a screen, after a medium or large batch, and before handoff. After a small batch (one component), the Playwright checks and visual diff are enough.
+
+### Then compare
+
+- **Against the primary reference:** which one is more specific to its subject, and why?
+- **Against the previous version:** better, same or worse, and is the main action higher or lower on a phone? If it's close, compare again with the order swapped.
+
+### Verdict
+
+- **Ship:** everything passes.
+- **Fix:** something in 5–14 fails. Fix 11–14 first. List fixes in priority order, with the smallest patch for each.
+- **Rethink:** something in 1–4 fails. Polish can't fix a missing idea: rework the structure or signature element from the locked direction. If the direction itself is the problem, tell the user and offer to reopen it.
+
+### Detector, after the verdict
+
+- Run `npx -y impeccable@latest detect --json <file, folder or URL>`. It's rule-based and free: no model, no account. For a URL, run it again with `--viewport 390x844`. Exit code 2 means it found something, not that it broke.
+- Fix what's real. A finding the user's brand kit requires (its own font or background colour) is accepted, not fixed; note it once in the brief.
+- It misses things, including tight headline tracking. A clean result doesn't replace the review.
+- If it can't run, say so and use the AI tells list above.
+
+### Stopping
+
+- **At most two automatic fix rounds** before the user sees the work. Rounds the user asks for don't count.
+- **Keep the best version, not the last.** If a round made things worse, go back to its snapshot.
+- If something still fails after two rounds, show the work and say what fails in one line.
+- Let the user see the work first: report only the verdict and what's unresolved, not the whole critique. The user's own preference always beats the reviewer's.
 
 ## Easy-to-miss checks
 
 - **Display type at full size.** At the widest breakpoint, look at each display headline up close: letters must not touch or crowd. Too-tight tracking at big sizes is a common miss; loosen it rather than shrinking the type.
-- **Consistency across pages.** The same item must be marked the same way everywhere. For example, if the homepage marks Grove as recommended, the plans page must too; same names, prices and labels on every screen.
+- **Consistency across pages.** The same item must be marked the same way everywhere. For example, if the homepage marks one plan as recommended, the plans page must too; same names, prices and labels on every screen.
 - **Equal-height siblings.** Cards in a row (plans, plants, features) line up at top and bottom, whatever their content length.
