@@ -1,6 +1,6 @@
 # Design advice
 
-Optional. These are defaults that often work, and mistakes that are easy to make. Break any of them for a good reason.
+Optional, and for any kind of interface. `app.md` and `website.md` add what is specific to each. These are defaults that often work, and mistakes that are easy to make. Break any of them for a good reason.
 
 ## Finding the idea
 
@@ -49,10 +49,3 @@ Fine when the brand asks for them, weak as a default:
 - Decide early whether the idea needs movement, and show it moving when the user chooses.
 - Motion should explain, respond or tell the story. One well-made moment beats many small effects.
 - Don't take scrolling away from the visitor, and give reduced-motion visitors a complete version.
-
-## App screens
-
-- Let the data shape the screen. Put what needs attention first, and mark problems where they're first seen, with a next step.
-- Design the empty, loading, error, long-text and success states along with the normal one.
-- Prefer undo to "Are you sure?", except for things that can't be undone.
-- On phones, rethink the screen for the thumb instead of stacking the desktop version.

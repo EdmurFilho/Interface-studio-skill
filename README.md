@@ -12,6 +12,7 @@ Works with any agent that supports skills (Claude Code, the Claude app, Codex, C
 
 - **Goal:** the best interface for your brand and job, on par with a $10k website from a professional studio unless you set another bar.
 - **Firm rules:** nothing invented, the main task comes first, nothing covered or cut off, demos that do what they say, clear payment terms, basic accessibility, and asking before spending money or sending your files anywhere.
+- **Websites and apps:** the agent works out which one you're making and uses the guide for it. Apps get advice on flows, data, states and speed of use; websites on story, proof and selling.
 - **Your choice:** the agent shows you directions that differ in idea, and you pick or mix before it builds.
 - **Finish:** a separate pass for the details, and an independent review by someone who didn't build it.
 - **Advice, not steps:** design notes, page checks and expert skills are there when they help. The agent can ignore them for a better idea.

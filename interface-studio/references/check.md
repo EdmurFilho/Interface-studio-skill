@@ -18,6 +18,11 @@ Give the reviewer the brief, the chosen direction, the working page and screensh
 >
 > List what to fix, most important first.
 
+For an app, replace questions 1 and 5 with these:
+
+> 1. Do the two or three main tasks from start to finish, then do each again. What slowed you down the second time? Which step could disappear?
+> 5. Try the worst data: empty, very long, late, wrong, and many rows. What broke, and did the screen say what to do next?
+
 Fix what's real. The user's preference beats the reviewer's.
 
 ## Expert and tool checks
