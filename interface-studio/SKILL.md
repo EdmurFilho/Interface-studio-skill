@@ -37,6 +37,7 @@ Each of these prevents a failure that hurt real projects.
 - The user picks the direction before you build it.
 - Ask before anything that costs money or credits, sends their files elsewhere, or runs `codex exec` for the first time in a project (`references/images.md`).
 - Respect the brand kit and an existing design system. Change them only when asked.
+- Don't cut or simplify features, motion or images for performance. Report the cost and let the user decide.
 - Keep the last good version, so any change can be undone.
 
 ## Working with the user

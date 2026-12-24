@@ -35,6 +35,8 @@ Run the ones that are installed and fit the page, before the last round of fixes
 
 They find faults; they don't replace the independent review. Fix what's real, and don't let them flatten the chosen idea.
 
+**Speed never decides what the page has.** Fix slowness in ways the user won't notice: compress images, load things later, write better code. Don't remove or simplify a feature, effect, animation or image to get a better score. If something is still slow, keep it, tell the user what it costs and what the options are, and let them decide.
+
 ## Page checks worth running
 
 Run these with Playwright. If it's missing, use any real browser you can control.
