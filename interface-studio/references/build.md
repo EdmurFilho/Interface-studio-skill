@@ -60,6 +60,10 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - minor actions show on hover, with tooltips
 - Progressive disclosure: summary first, detail on demand. Use "Load more" rather than infinite scroll so the footer stays reachable.
 
+**Demos and choices**
+- A demo does what the text beside it says, and its first likely action visibly changes something. If a control in a drawn screen doesn't work, don't write as if it does.
+- When the visitor picks an option (colour, size, plan), every later picture, price and summary follows it. If a picture for an option is missing, get it (`images.md`) or use one that doesn't show the difference.
+
 **Floating elements**
 - A floating button or panel never sits over headings, text, data or controls, at any scroll position. Put it in an empty margin, make it a solid full-width bar with space reserved for it, or hide it where it would cover something.
 - Hide a floating CTA while the same action is already on screen.
@@ -144,6 +148,11 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - Outcome-oriented CTA copy.
   - Product-specific guarantees rather than generic trust badges.
   - Only real reviews and real stock levels. Never fake urgency.
+
+### Any page that takes money
+- Next to the pay button: what's charged now, what's charged later and when, delivery cost, how refunds or cancelling work, and a way to get in touch.
+- The confirmation says what was bought, what was paid, what happens next and who to contact. It sounds like a purchase, not a waiting list.
+- Use only the client's real terms. If one is missing, ask; until it arrives, use a labelled placeholder and put it on the handoff list.
 
 ### Landing and conversion
 - **CTAs:**

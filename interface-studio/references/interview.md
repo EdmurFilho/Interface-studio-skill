@@ -32,6 +32,7 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
   - the vibe
   - existing assets (look at the photos, and start the brief's image list from them)
   - references
+  - if it takes money: refunds, later payments, delivery and contact details
 - For apps, write a short PRD first, then design one flow at a time. Map each flow before styling it. Check every option list for "other / search" and "skip".
 
 ## Tools to detect during the interview

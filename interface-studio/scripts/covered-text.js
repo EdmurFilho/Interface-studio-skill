@@ -4,14 +4,15 @@
 // Full-width bars (90% of the window or wider) are ignored: check those by eye.
 (() => {
   const hits = new Set();
+  const visible = (el) => el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
   const floats = [...document.querySelectorAll('body *')].filter((el) => {
     const box = el.getBoundingClientRect();
     return ['fixed', 'sticky'].includes(getComputedStyle(el).position)
-      && box.width && box.height && box.width < innerWidth * 0.9;
+      && visible(el) && box.width && box.height && box.width < innerWidth * 0.9;
   });
   for (const el of document.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li,td,th,label,a,button,input,select,svg text')) {
     const box = el.getBoundingClientRect();
-    if (!box.width || !box.height) continue;
+    if (!box.width || !box.height || !visible(el)) continue;
     for (const x of [0.05, 0.5, 0.95]) {
       for (const y of [0.2, 0.5, 0.8]) {
         const top = document.elementFromPoint(box.left + box.width * x, box.top + box.height * y);
