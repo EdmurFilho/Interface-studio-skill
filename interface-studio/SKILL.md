@@ -37,17 +37,24 @@ Each of these prevents a failure that hurt real projects.
 - The user picks the direction before you build it.
 - Ask before anything that costs money or credits, sends their files elsewhere, or runs `codex exec` for the first time in a project (`references/images.md`).
 - Respect the brand kit and an existing design system. Change them only when asked.
+- Don't cut or simplify features, motion or images for performance. Report the cost and let the user decide.
 - Keep the last good version, so any change can be undone.
 
 ## Working with the user
 
 - **Look before you ask.** Read the prompt, files and project first. Ask only what would change the design, all in one message, with your best guess filled in. If nothing is missing, say what you assume and start.
 - **Show real choices.** Give the user directions that differ in idea, not just in colour or type. You decide how many, and how to show them: a canvas (`references/canvas.md`), working samples or moving ones. Show enough of each to judge it fairly, including any movement or interaction the idea depends on.
+- **Polish the moment that matters.** Bring one key moment of each direction close to final quality before you show it: its type, words, images and movement. The rest can stay a sketch. A rough version makes people reject a good idea.
+- **Go past the first idea.** Name the ideas any designer would have for this brief, then make sure at least one direction goes beyond them. An obvious idea can still be shown if it's strong.
 - **Let bold ideas be bold.** If an idea makes the main task harder, first look for a version that keeps the idea and fixes the task. Tame or drop it only if there isn't one.
 - **Skip this when the choice is already made.** With a detailed spec, a reference to match or a small fix, go straight to the work.
 - **Improving something that exists?** Find out what bothers the user, keep what works, and say so if the problem is the idea and not the styling.
 - **Asked only for an opinion?** Give it, and change nothing.
 - **Changes:** make the change that was asked for and leave the rest alone. When the user corrects your taste, remember it for the rest of the project.
+
+## Experts
+
+Before you build, look through `routing.md` and use an installed expert where it would make the result better. Which ones, and how many, is your call.
 
 ## Finish
 
@@ -55,7 +62,8 @@ Finish is where good ideas usually fall short, so give it its own time after the
 
 1. Go through every screen at full size, on phone and desktop. Make the weakest section as good as the strongest.
 2. Look closely at type, spacing, image quality, motion and the small states.
-3. Get an independent review (`references/check.md`), because builders overrate their own work.
+3. Run Playwright, Chrome DevTools, Cloudflare's web-perf and the expert checks that fit the page (`references/check.md`).
+4. Get an independent review (same file), because builders overrate their own work.
 
 Keep improving while a round makes a visible difference. Stop when it doesn't, or when you reach a limit the user set. Then show the work and say plainly what's still weak.
 

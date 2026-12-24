@@ -1,6 +1,6 @@
-Use the interface-studio skill in Direct mode. Build the "Today" screen for Berth, a tool for marina staff.
+Use the interface-studio skill. Build the "Today" screen for Berth, a tool for marina staff.
 
-This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, take the option you'd recommend and write it in the brief's log.
+This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, take the option you'd recommend and write it in the design brief.
 
 **Who and when:** one harbour office worker, on a 1440px desktop all day and on a phone while walking the docks.
 **Main task:** see which boats arrive and leave today, and assign a berth to each arrival.

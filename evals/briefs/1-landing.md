@@ -1,6 +1,6 @@
 Use the interface-studio skill. Build a landing page for Rasp.
 
-This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, including the direction, take the option you'd recommend and write it in the brief's log. Use HTML samples for the directions; don't use a design canvas.
+This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, including the direction, take the option you'd recommend and write it in the design brief. Use HTML samples for the directions; don't use a design canvas.
 
 **Product:** Rasp is a neighbourhood tool library. Members borrow drills, sanders, ladders and garden tools instead of buying them. You reserve online and pick up from a locker, open 6:00 to 23:00.
 **Why it exists:** a power drill is used for minutes in its whole life, and most flats have nowhere to keep one.
