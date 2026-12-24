@@ -1,8 +1,8 @@
 # UI libraries
 
-Load when choosing the UI library, at the end of the direction phase. Part of the frontend design skill; the orchestrator loads only the files the current phase needs.
+Open this if the project needs a UI library. Many pages don't.
 
-Pick **one** styled system per project. Theme it from the locked tokens; never ship its default look.
+Pick **one** styled system per project. Theme it from the chosen direction; never ship its default look.
 
 | Role | Libraries | When |
 |---|---|---|
@@ -28,7 +28,7 @@ Astryx is strong for agents: 150+ accessible components, themes, and a CLI/MCP t
 - marketing sites, portfolios or landing pages: use the styled system + effect blocks instead
 
 **When you use it:**
-- Theme it from the locked tokens on day one (colours, type scale, radius, spacing, motion). Never start from a stock theme.
+- Theme it from the chosen direction on day one (colours, type scale, radius, spacing, motion). Never start from a stock theme.
 - Uniqueness comes from the hero visual, imagery, motion motifs and copy, which Astryx doesn't touch.
 
 The same rule applies to shadcn/ui. Its default look is just as recognizable as Astryx's.

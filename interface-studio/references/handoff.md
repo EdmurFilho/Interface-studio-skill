@@ -1,14 +1,14 @@
 # Handoff
 
-Load this file when the handoff phase starts: after the finish check and the interaction polish. It's part of the frontend design skill. The orchestrator loads only the file for the current phase.
+Open this when the user is happy with the result. Deliver what the next person needs, and skip what this project doesn't.
 
 ## Finish check first
 
 Before handing anything off:
 
-- Compare the result against the interview's answer to "what does finished look like?"
-- Anything missing goes back into the refine loop, not into the handoff notes.
-- Run the last self-check pass from `check.md`, including speed: Core Web Vitals via Cloudflare web-perf.
+- Compare the result with "Finished looks like" in the brief.
+- Fix anything missing instead of listing it in the handoff notes.
+- Run the last checks from `check.md`, including speed.
 
 ## What to deliver, by mode
 
@@ -34,9 +34,9 @@ Before handing anything off:
 ## Save the design system
 
 - **Extract.** Run impeccable extract to pull reusable tokens and components into the design system. It changes code, so re-run the Playwright checks and visual diff afterwards.
-- **Document.** Keep `DESIGN.md` current (impeccable document), and lint it again (`direction.md`, "Writing the locked direction down"). Link it from `design/brief.md`.
+- **Document.** Keep `DESIGN.md` current (impeccable document), and lint it again with `npx -y @google/design.md lint DESIGN.md`. Link it from `design/brief.md`.
 - **Learn.** End the session with learn-taste, so the user's corrections become lasting rules in `DESIGN.md`. It proposes rules and writes only the ones the user approves, next to the topic they belong to.
-- **Reuse.** The next project for the same brand starts from this saved system and skips those interview questions.
+- **Reuse.** The next project for the same brand starts from this saved system and doesn't ask those questions again.
 
 ## Portable design system
 
