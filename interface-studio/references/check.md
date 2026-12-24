@@ -20,22 +20,24 @@ Give the reviewer the brief, the chosen direction, the working page and screensh
 
 Fix what's real. The user's preference beats the reviewer's.
 
-## Expert checks
+## Expert and tool checks
 
 Run the ones that are installed and fit the page, before the last round of fixes. If one is missing, do that check yourself and say so.
 
-| When | Expert |
+| When | Use |
 |---|---|
+| Every finished page | Playwright, for the page checks below: screenshots at each size, every flow, covered text, keyboard |
+| Every finished page | Chrome DevTools for agents, for console errors, failed requests and a performance trace |
+| Every finished page | web-perf (Cloudflare), for loading speed and Core Web Vitals. It runs through Chrome DevTools; without it, use Lighthouse (`npx lighthouse <url>`) |
 | Every finished page | web-design-guidelines, for interface and accessibility rules |
 | It has animation | review-animations (Emil Kowalski) |
 | It shows changing or user-written data | break-ui (Emil Kowalski) |
-| It's going live | web-perf (Cloudflare), which needs Chrome DevTools |
 
 They find faults; they don't replace the independent review. Fix what's real, and don't let them flatten the chosen idea.
 
 ## Page checks worth running
 
-Use a real browser. Playwright works almost anywhere.
+Run these with Playwright. If it's missing, use any real browser you can control.
 
 - **Sizes:** at least 390×844, 1280×800 and 1440×900, plus one small phone and one wide screen. Short laptop screens hide the most faults.
 - **Flows:** click through every flow, including wrong input, empty and error states, and long text.
@@ -44,4 +46,4 @@ Use a real browser. Playwright works almost anywhere.
 - **Sound and video:** play them through the page's own buttons and confirm that something really comes out. Measuring the audio on its own misses a page that mutes it.
 - **After a change:** compare with the earlier screenshots, so nothing else moved.
 - **Detector:** `npx -y impeccable@latest detect --json <file or URL>` is free and rule-based. Treat its findings as hints, not orders.
-- **Before handoff:** speed, accessibility and image sizes.
+- **Before handoff:** speed again on the final build, accessibility and image sizes.

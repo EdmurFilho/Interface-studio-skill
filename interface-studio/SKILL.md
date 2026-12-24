@@ -59,7 +59,7 @@ Finish is where good ideas usually fall short, so give it its own time after the
 
 1. Go through every screen at full size, on phone and desktop. Make the weakest section as good as the strongest.
 2. Look closely at type, spacing, image quality, motion and the small states.
-3. Run the expert checks that fit the page (`references/check.md`).
+3. Run Playwright, Chrome DevTools, Cloudflare's web-perf and the expert checks that fit the page (`references/check.md`).
 4. Get an independent review (same file), because builders overrate their own work.
 
 Keep improving while a round makes a visible difference. Stop when it doesn't, or when you reach a limit the user set. Then show the work and say plainly what's still weak.
