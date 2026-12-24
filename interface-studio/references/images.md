@@ -1,8 +1,6 @@
 # Getting the images
 
-Load when the image list has an image that nobody has yet. Part of the frontend design skill; the orchestrator loads only the file for the current phase.
-
-The list itself lives in the brief (`direction.md`, "The image list"). This file is about filling it. No images missing? Skip it.
+Open this when the design needs an image that nobody has yet. Keep the list of images, and where each came from, in the brief.
 
 ## What may be made
 
@@ -27,7 +25,7 @@ A design that works without the image is also a good answer. Suggest it when sou
 
 - **Write the shot first.** Every image to be made or found has a one-line shot description in the image list: subject, angle, light, background, and where text will sit.
 - **Key image first.** Make it alone and show it. Once the user approves it, make the others to match its light, colour and style, giving it to the tool as a reference image where possible.
-- **When to start:** after the direction is picked. If the directions can't be judged without a photo, make one draft key image and use it in all four samples.
+- **When to start:** after the direction is picked. If the directions can't be judged without a photo, make a draft for them first.
 - **Judge every image, and ask for adjustments** (next section). Never put headlines, prices or interface text inside an image.
 - **Save** finals in the project's own asset folder (`design/prototype/assets/` in demo mode), sized and compressed for the web, and update the image list. Prompts and rejected tries stay in `design/images/`.
 
@@ -64,7 +62,7 @@ Codex (OpenAI's coding agent) comes with an image skill called `$imagegen`. It n
 - **Yes:** it covers that number of images, up to 3 tries each, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
 - **No, or nobody is there to answer:** go to stock photos.
 - Permission already given in the user's request counts as a yes, within any limit it sets.
-- Record the answer in the brief under "Optional tools", and don't ask again after a no.
+- Record the answer in the brief, and don't ask again after a no.
 
 **3. Run it, one image at a time.** Write the prompt to `design/images/prompts/<name>.md`:
 
@@ -76,7 +74,7 @@ Don't change any other file.
 
 Shot: <the shot description>
 Shape: <e.g. 16:9, wide>
-Style: <light, colours and mood, from the locked direction>
+Style: <light, colours and mood, from the chosen direction>
 Keep clear: <where the page puts text>
 Avoid: text, logos, watermarks
 ```
