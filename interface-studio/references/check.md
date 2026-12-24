@@ -20,6 +20,19 @@ Give the reviewer the brief, the chosen direction, the working page and screensh
 
 Fix what's real. The user's preference beats the reviewer's.
 
+## Expert checks
+
+Run the ones that are installed and fit the page, before the last round of fixes. If one is missing, do that check yourself and say so.
+
+| When | Expert |
+|---|---|
+| Every finished page | web-design-guidelines, for interface and accessibility rules |
+| It has animation | review-animations (Emil Kowalski) |
+| It shows changing or user-written data | break-ui (Emil Kowalski) |
+| It's going live | web-perf (Cloudflare), which needs Chrome DevTools |
+
+They find faults; they don't replace the independent review. Fix what's real, and don't let them flatten the chosen idea.
+
 ## Page checks worth running
 
 Use a real browser. Playwright works almost anywhere.

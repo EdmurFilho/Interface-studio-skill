@@ -49,13 +49,18 @@ Each of these prevents a failure that hurt real projects.
 - **Asked only for an opinion?** Give it, and change nothing.
 - **Changes:** make the change that was asked for and leave the rest alone. When the user corrects your taste, remember it for the rest of the project.
 
+## Experts
+
+Before you build, look through `routing.md` and use an installed expert where it would make the result better. Which ones, and how many, is your call.
+
 ## Finish
 
 Finish is where good ideas usually fall short, so give it its own time after the build works.
 
 1. Go through every screen at full size, on phone and desktop. Make the weakest section as good as the strongest.
 2. Look closely at type, spacing, image quality, motion and the small states.
-3. Get an independent review (`references/check.md`), because builders overrate their own work.
+3. Run the expert checks that fit the page (`references/check.md`).
+4. Get an independent review (same file), because builders overrate their own work.
 
 Keep improving while a round makes a visible difference. Stop when it doesn't, or when you reach a limit the user set. Then show the work and say plainly what's still weak.
 
