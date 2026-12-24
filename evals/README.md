@@ -4,13 +4,13 @@ Use this to find out whether a change helped, instead of guessing from one run. 
 
 | Brief | Tests |
 |---|---|
-| `briefs/1-landing.md` | Build mode: ideas, directions, a full page. The brand deliberately has no cream, serif or clay, so the default AI look can't hide behind the brand kit |
-| `briefs/2-dashboard.md` | Direct mode: app UI, states, real tasks |
-| `briefs/3-redesign.md` | Upkeep mode, starting from `fixtures/weak-page/` |
+| `briefs/1-landing.md` | A new page from nothing: ideas, directions, a full build. The brand deliberately has no cream, serif or clay, so the default AI look can't hide behind the brand kit |
+| `briefs/2-dashboard.md` | A detailed spec: app UI, states, real tasks |
+| `briefs/3-redesign.md` | Improving an existing page, starting from `fixtures/weak-page/` |
 
 Brief 1 supplies only facts and brand rules, no photos, so the skill has to get its own images. It gives permission to run `codex exec` for up to 5 images, which counts towards your Codex limits; delete that sentence if you don't want it. Results from before this change aren't comparable.
 
-Every brief already contains the answers the interview would ask for, so runs can finish without you.
+Every brief already contains the answers the agent would ask for, so runs can finish without you.
 
 ## 1. Prepare
 
@@ -42,7 +42,7 @@ Add one line per run to `results.csv`:
 
 - cost, turns and minutes
 - detector findings: `npx -y impeccable@latest detect --json <page>`, counting only what the brief's brand doesn't require
-- phases it skipped, and whether it claimed a check it didn't run
+- checks it skipped (`phases_skipped` in the file), and whether it claimed one it didn't run
 
 ## 4. Compare blind
 
@@ -63,4 +63,4 @@ It screenshots both pages, puts them left and right at random, and writes a page
 - A version that ties on quality but costs clearly less is also a win.
 - **Check the kit itself once:** compare a version with itself. If you strongly prefer one side, single pairs are too noisy to trust.
 
-To test only the direction phase, which is much cheaper, add this to brief 1: "Stop after drawing the four directions."
+To test only the direction phase, which is much cheaper, add this to brief 1: "Stop after making the directions, before the full build."

@@ -44,6 +44,8 @@ Each of these prevents a failure that hurt real projects.
 
 - **Look before you ask.** Read the prompt, files and project first. Ask only what would change the design, all in one message, with your best guess filled in. If nothing is missing, say what you assume and start.
 - **Show real choices.** Give the user directions that differ in idea, not just in colour or type. You decide how many, and how to show them: a canvas (`references/canvas.md`), working samples or moving ones. Show enough of each to judge it fairly, including any movement or interaction the idea depends on.
+- **Polish the moment that matters.** Bring one key moment of each direction close to final quality before you show it: its type, words, images and movement. The rest can stay a sketch. A rough version makes people reject a good idea.
+- **Go past the first idea.** Name the ideas any designer would have for this brief, then make sure at least one direction goes beyond them. An obvious idea can still be shown if it's strong.
 - **Let bold ideas be bold.** If an idea makes the main task harder, first look for a version that keeps the idea and fixes the task. Tame or drop it only if there isn't one.
 - **Skip this when the choice is already made.** With a detailed spec, a reference to match or a small fix, go straight to the work.
 - **Improving something that exists?** Find out what bothers the user, keep what works, and say so if the problem is the idea and not the styling.

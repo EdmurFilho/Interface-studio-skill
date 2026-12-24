@@ -1,6 +1,6 @@
-Use the interface-studio skill in Upkeep mode. The page in `index.html` looks generic and people can't find how to book. Improve it.
+Use the interface-studio skill. The page in `index.html` looks generic and people can't find how to book. Improve it.
 
-This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, take the option you'd recommend and write it in the brief's log. If you think it needs a new direction, choose one yourself.
+This is an unattended test. Don't ask me anything: everything you need is below. Where the skill needs a decision from me, take the option you'd recommend and write it in the design brief. If you think it needs a new direction, choose one yourself.
 
 **What it is:** the homepage of Northgate Physio, a two-room physiotherapy clinic. **One action:** book a first visit.
 **Audience:** people in pain, often over 50, often on a phone.
