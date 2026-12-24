@@ -130,6 +130,7 @@ These need the user's accounts, so don't set them up. Check which are already co
 | Figma | Your agent's connector or MCP settings; Code Connect in Figma for component mapping | Drafting directions as editable frames |
 | Mobbin | Your agent's connector or MCP settings (needs a Mobbin account) | Real app flows for research |
 | Higgsfield | Connector (paid credits) | AI hero images and video |
+| Codex CLI | Install it from OpenAI, then `codex login`. The skill always asks before running it | Generated images, counted towards the user's Codex limits |
 | Blender MCP | Blender with its MCP add-on, connected to your agent | Custom 3D renders and GLB models |
 | Open Design | Desktop app from its GitHub releases (macOS/Windows), or Docker. Then `od mcp install <agent>` (add `--print` to preview), or copy the snippet from its Settings → MCP server. Use Open Design's own `od`; macOS and Linux have an unrelated command with that name | Second-choice drafting canvas |
 

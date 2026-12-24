@@ -8,6 +8,8 @@ Use this to find out whether a change helped, instead of guessing from one run. 
 | `briefs/2-dashboard.md` | Direct mode: app UI, states, real tasks |
 | `briefs/3-redesign.md` | Upkeep mode, starting from `fixtures/weak-page/` |
 
+Brief 1 supplies only facts and brand rules, no photos, so the skill has to get its own images. It gives permission to run `codex exec` for up to 5 images, which counts towards your Codex limits; delete that sentence if you don't want it. Results from before this change aren't comparable.
+
 Every brief already contains the answers the interview would ask for, so runs can finish without you.
 
 ## 1. Prepare
@@ -18,7 +20,7 @@ Every brief already contains the answers the interview would ask for, so runs ca
 4. Copy one version's `interface-studio` folder into the folder where your agent reads project skills (Claude Code: `.claude/skills/`).
 5. Make sure the agent can't see another copy. A global copy can win over the project's.
 
-**Only the skill version may change.** Keep the agent, model, effort, experts and tools the same.
+**Only the skill version may change.** Keep the agent, model, effort, experts and tools the same, including which image tools are connected and whether Codex is signed in.
 
 ## 2. Run
 
@@ -28,7 +30,7 @@ Start a new session in the folder and paste the whole brief. With Claude Code yo
 claude -p "$(cat /path/to/evals/briefs/1-landing.md)" \
   --setting-sources project --strict-mcp-config \
   --model <exact-model-id> --max-budget-usd <limit> \
-  --permission-mode acceptEdits --allowedTools "Bash(npx *)" "Bash(node *)" "Bash(mkdir *)" WebSearch WebFetch \
+  --permission-mode acceptEdits --allowedTools "Bash(npx *)" "Bash(node *)" "Bash(mkdir *)" "Bash(codex *)" "Bash(curl *)" WebSearch WebFetch \
   --output-format json > run.json
 ```
 

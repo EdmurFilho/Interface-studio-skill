@@ -6,8 +6,10 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
 
 ## Before the first screen
 
+- Reread the Quality bar in the brief. It asks for more care in what's planned, not for more sections or effects.
 - Build from the section plan in the brief: its order, goals, headlines and visuals. If something has to change, update the plan and tell the user.
-- Use only images marked approved in the image list. If one isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
+- Settle who will review the work, because it can't be you: read "Who reviews, and what they get" in `check.md` and note the reviewer in the brief.
+- Use only images marked approved in the image list. If one is missing, get it as `images.md` describes. If it still isn't ready, use a plainly labelled placeholder in the right shape and keep its status as placeholder, so it reaches the handoff list. Never swap in a stock photo silently.
 
 ## Components
 - **Radius:** one radius for small components. Never three radii in one card.
@@ -58,10 +60,18 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - minor actions show on hover, with tooltips
 - Progressive disclosure: summary first, detail on demand. Use "Load more" rather than infinite scroll so the footer stays reachable.
 
+**Demos and choices**
+- A demo does what the text beside it says, and its first likely action visibly changes something. If a control in a drawn screen doesn't work, don't write as if it does.
+- When the visitor picks an option (colour, size, plan), every later picture, price and summary follows it. If a picture for an option is missing, get it (`images.md`) or use one that doesn't show the difference.
+
+**Floating elements**
+- A floating button or panel never sits over headings, text, data or controls, at any scroll position. Put it in an empty margin, make it a solid full-width bar with space reserved for it, or hide it where it would cover something.
+- Hide a floating CTA while the same action is already on screen.
+
 **Imagery**
 - Use images from the user's domain. Every image needs a purpose.
 - Color-grade images to the palette.
-- Use real avatars and real, edited product screenshots. No stock smiling people, no initials avatars.
+- Use real avatars and real, edited product screenshots, cropped so their text is readable. No stock smiling people, no initials avatars.
 - Text over images: a gradient into a readable area, or a dark overlay.
 
 **Sections**
@@ -138,6 +148,11 @@ Conversion figures quoted from creators are unverified claims. Contrast follows 
   - Outcome-oriented CTA copy.
   - Product-specific guarantees rather than generic trust badges.
   - Only real reviews and real stock levels. Never fake urgency.
+
+### Any page that takes money
+- Next to the pay button: what's charged now, what's charged later and when, delivery cost, how refunds or cancelling work, and a way to get in touch.
+- The confirmation says what was bought, what was paid, what happens next and who to contact. It sounds like a purchase, not a waiting list.
+- Use only the client's real terms. If one is missing, ask; until it arrives, use a labelled placeholder and put it on the handoff list.
 
 ### Landing and conversion
 - **CTAs:**

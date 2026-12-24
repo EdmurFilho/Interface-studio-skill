@@ -32,6 +32,7 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
   - the vibe
   - existing assets (look at the photos, and start the brief's image list from them)
   - references
+  - if it takes money: refunds, later payments, delivery and contact details
 - For apps, write a short PRD first, then design one flow at a time. Map each flow before styling it. Check every option list for "other / search" and "skip".
 
 ## Tools to detect during the interview
@@ -47,6 +48,7 @@ Load when the interview phase starts. Part of the frontend design skill; the orc
 - **Prefill every answer** with your best guess from the prompt, so the user can submit the form unchanged. Say: skip what doesn't apply, and defaults will fill in.
 - **Rendering the form:** if the host has a question tool, put the 3–4 questions that matter most there (such tools often cap the number of questions), and list the rest as prefilled defaults the user can change in one reply. Without a question tool, send one numbered list with defaults.
 - **Keep recommendations consistent.** Before sending the form, check that each recommended answer fits the others. For example, if checkout or accounts are in scope, don't recommend a stack that makes them hard later.
+- **Quality bar.** Don't ask about it. List the brief's default as one of the prefilled answers, so the user can change it, for example to "a quick draft".
 - **Canvas question.** If you couldn't detect a drafting canvas (`routing.md`, section 2), add one question: which canvas they'd like the directions on. Options: Claude's built-in design, Open Design (free; I can help set it up), or plain HTML pages.
 - **Skip the form** when the prompt and project already answer it. State your assumptions in one message and continue.
 - One form locks the brief. Don't follow it with a second round of questions; open questions go into the brief as assumptions.

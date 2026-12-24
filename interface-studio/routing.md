@@ -20,6 +20,7 @@ The orchestrator reads this file to decide which expert, library or tool to load
 | Scroll-driven landing page or portfolio | scroll-craft | Pinned sections, video scrub, its own checks |
 | 3D scene or product object | MengTo skills | Three.js materials, lighting, camera tours |
 | 3D asset or rendered visual needed | Blender MCP (if present), then MengTo skills to put it on the page | Custom renders and GLB models without paid generators |
+| An image is needed and the user doesn't have it | No expert. Follow `references/images.md` | A fixed order of sources, from the user's photos to a labelled placeholder |
 | Maps | mapbox-cartography | Map style, colour, label hierarchy |
 | Product demo for a landing page or docs | stageshow | Faux UI stills and cursor demos |
 | React animation | /motion (motion.dev) | Best practices, docs search, springs. Its performance audit is a paid feature, so don't rely on it |
@@ -71,7 +72,9 @@ The rules:
 | **Mobbin MCP** | Mobbin tools in session | Research, for app flows; needs an account | Web research of shipped apps |
 | **Open Design** (local app, Apache-2.0) | Open Design MCP in session, or the app installed (Windows: `%LOCALAPPDATA%\Programs\Open Design`; macOS: `/Applications/Open Design.app`) | Direction, when the user wants a design canvas and Claude's built-in design isn't available (see `references/canvas.md`) | HTML direction samples |
 | **Blender MCP** (local, free) | Blender tools in session | Only when the brief calls for 3D or custom renders: a product hero render, a turntable or loop, a GLB model for a Three.js scene, device or packaging mockups. Slow and heavy, so never for flat UI | Real photos, the user's own assets, or a CSS/SVG treatment |
-| **Higgsfield MCP** | Higgsfield tools in session | Only if the user wants custom hero media; costs credits | Real photos, Pexels, the user's own assets |
+| **Higgsfield MCP** | Higgsfield tools in session | Only if the user wants custom hero media; costs credits | The next source in `references/images.md` |
+| **Other image tools** (Canva, Figma and others) | A tool in session that makes images | Never; use one if it's there | The next source in `references/images.md` |
+| **Codex CLI** (its `$imagegen` skill) | `codex --version`, then `codex login status`; only when images are missing and no image tool is connected | Never suggest installing it. If it's there, ask before the first `codex exec` run in each project (`references/images.md`, "Codex") | Free stock photos, then a labelled placeholder |
 
 ---
 

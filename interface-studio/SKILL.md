@@ -51,7 +51,7 @@ Before calling any expert, read its SKILL.md. Summaries in `routing.md` are only
 | 2 | **Research** | `research.md` | 3–5 outside references, one from outside the category, written up in `design/research/references.md`; one chosen as the primary style. Never skipped in Build mode |
 | 3 | **Direction** | `direction.md`, `canvas.md` | Ideas tested in text first; then the user picked or mixed one of 4 distinct directions, one of them a convention-breaker, shown on the drafting canvas |
 | 4 | **Lock** | `direction.md`, `libraries.md` | Tokens (type, spacing, colour, motion) and `DESIGN.md` written and linted; UI library chosen and themed from the tokens. In implement mode, a design-system linter suggested if none is set up (`routing.md`, section 2) |
-| 5 | **Screen inventory** | `direction.md`, "The image list" | User confirmed, in one message, the list of screens and flows (most important first) and the section plan for each main page, both in the brief, with the image list completed to match. A section with no goal of its own is cut |
+| 5 | **Screen inventory** | `direction.md`, "The image list"; `images.md` if any image is missing | User confirmed, in one message, the list of screens and flows (most important first) and the section plan for each main page, both in the brief, with the image list completed to match. A section with no goal of its own is cut |
 | 6 | **Build** | `build.md` | Screens built in the chosen mode, every state included, using stable component IDs |
 | 7 | **Self-check** | `check.md` | Independent review passed (or its open failures stated) and detector run, before every review the user sees |
 | 8 | **Review and refine** | `check.md` + `routing.md`, section 3 | User is happy, or the soft limit is reached |
@@ -102,6 +102,7 @@ How you handle them:
 - Never list the whole expert map.
 - Ask at most one question to route. In Build mode, all questions go in the turn-1 form.
 - Show the work before critiquing it. Critique silently before showing, or on request.
+- Ask before the first `codex exec` run in each project, and before anything that costs money or credits (`images.md`).
 - Never report a check as done if its tool was missing. Say what was checked, and how.
 
 ## Subagents
@@ -109,14 +110,14 @@ How you handle them:
 Delegate only tasks that are independent, have a clear output and produce messy intermediate work:
 - **Research:** one subagent per group of references.
 - **Direction samples:** one per direction.
-- **Self-check:** one reviewer that didn't build the screens. It gets only the inputs listed in `check.md`, never your reasoning.
+- **Self-check:** one reviewer that didn't build the screens. It gets only the inputs listed in `check.md`, never your reasoning. This is the one task that always needs someone else: without subagents, use the other options in `check.md`, "Who reviews".
 - **Building screens:** one per screen, but only after the tokens are locked.
 
 How to run them:
 - Each subagent gets the brief and one task.
 - Each returns a file in the agreed folder, plus a 3-line summary. You merge the results.
 - Run 3–4 at most in parallel.
-- If subagents aren't available, run the same steps one after another.
+- If subagents aren't available, run the same steps one after another, except the self-check.
 
 Keep these with you: choosing the direction, talking to the user, and merging results.
 
@@ -131,6 +132,7 @@ design/
   research/       mood board, reference notes
   directions/     the samples; mark the chosen one
   checks/         Playwright scripts and screenshots
+  images/         prompts and tries for generated images
   snapshots/      one per edit batch
   handoff/        data contract, component map, states, README
   prototype/      demo mode only

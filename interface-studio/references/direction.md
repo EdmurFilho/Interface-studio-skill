@@ -71,7 +71,8 @@ Keep it in the brief. Start it in the interview, and complete it with the sectio
 
 - **Look before you list.** Open every photo provided. Note what it shows, its shape, and any flaw that limits its use (too small, busy where the text goes, wrong light). A provided photo with no such flaw counts as approved.
 - **Settle the key image first:** the product or hero shot. Match the others to its light, colour and details.
-- **Say what's missing early.** Tell the user which photos to take or find, with subject, angle, light and shape, or suggest a design that doesn't need them.
+- **Write a one-line shot description** for every image that doesn't exist yet: subject, angle, light and background.
+- **Say what's missing early,** then get it as `images.md` describes: the user's photos, a connected image tool, Codex if they agree, stock photos, then a placeholder. Or suggest a design that doesn't need it.
 - **When there are several candidates,** weigh them yourself, then show the user only your pick, plus any fault they'd notice on the page. The user approves.
 - No images planned? Write "none" and carry on. Don't add images just to fill the list.
 
@@ -94,6 +95,8 @@ Keep it in the brief. Start it in the interview, and complete it with the sectio
 
 ## Choosing the directions
 
+**Read the Quality bar in the brief first.** Each direction needs a memorable idea of its own to meet it.
+
 **Ideas first, in text. Draw nothing until these steps are done:**
 
 1. **Write 7 one-line ideas** from the audience's world and the product's own story: places, objects, habits, tools, words. "Prices are written up like a workshop job card" is an idea; "warm and minimal" is not.
@@ -110,11 +113,13 @@ Keep it in the brief. Start it in the interview, and complete it with the sectio
 - **One convention-breaker.** Take a convention from `design/research/references.md` ("Usual patterns in this category") and break it with something only this brand has: its story, product, motif or voice. Example for a bike repair service: prices as a filled-in workshop job card, instead of three pricing columns. It must still be usable and on brand; it's bold, not random. Label it clearly as the convention-breaker, and say which convention it breaks.
 - **Never spend a slot on a deliberately generic option** ("the usual", "the safe one"). The grounded directions are already familiar enough.
 - **Same content in every sample.** All four show the hero plus the same content-heavy section (products, pricing, the main table), with the same real copy, facts and photos. Otherwise the user picks the better headline, not the better direction. Every hero also shows what the brief lists under "Must be visible on the first screen".
-  - Imagery and voice can still differ: crop, grade or frame the same photos differently, or reword the same facts. If a direction needs a photo that doesn't exist yet, say so next to it.
+  - Imagery and voice can still differ: crop, grade or frame the same photos differently, or reword the same facts. If a direction needs a photo that doesn't exist yet, say so next to it (or make one shared draft: `images.md`, "How to work").
 - Present them as cards the user picks from (or mixes), with one line on what each is good for.
 
 ## Choosing the asset source for the hero
 
-- **Real photos or the user's own assets:** the default whenever they exist.
-- **Blender (if connected):** for products, objects and 3D scenes. Render a still for approval first; animate (turntable, loop) or export GLB only after the still is approved. Keep the render's lighting and palette consistent with the locked tokens.
-- **An AI image or video generator:** only if one is connected and the user wants it, and always with the cost shown first.
+Follow the order in `images.md`. For Blender renders and any video, also:
+
+- Get a still approved first. Animate (turntable, loop) or export GLB only after that.
+- Keep the lighting and palette consistent with the locked tokens.
+- Show the cost before each paid generation.

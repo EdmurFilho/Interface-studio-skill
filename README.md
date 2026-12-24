@@ -22,7 +22,7 @@ Interview → Research → Direction → Lock → Screens → Build → Self-che
 | **Lock** | Type, spacing, colour and motion tokens, plus a `DESIGN.md`. The UI library is themed from the tokens, never shipped with its default look |
 | **Screen inventory** | You confirm the list of screens and flows; the most important one is built first |
 | **Build** | Every state included (empty, loading, error, success), with stable `data-component` IDs you can point at |
-| **Self-check** | Playwright screenshots at 4 widths, flows, reduced motion and a visual diff, then an independent reviewer that didn't build the screens and a free rule-based detector, all before you see anything |
+| **Self-check** | Every project has a quality bar, by default the standard of a $10k website from a professional studio. You can change it in the brief. Playwright screenshots at 4 widths, flows, reduced motion and a visual diff, a check for floating buttons that cover text, then an independent reviewer that didn't build the screens and a free rule-based detector, all before you see anything |
 | **Refine** | Cheapest way first: direct edits on the canvas, point at a component ID, quick-action chips, annotated screenshots, then chat. Changes are batched, sized, snapshotted and re-checked |
 | **Polish** | Checked against your definition of "finished", then motion is added and reviewed |
 | **Handoff** | Data contract, component map, states, end-to-end tests, a README, and the design system saved for next time |
@@ -48,6 +48,8 @@ Each decision has one lead, so experts don't fight:
 Specialists are loaded only when the brief calls for them: GSAP and transitions.dev for motion, scroll-craft for scroll-driven pages, MengTo's skills for 3D, Mapbox cartography for maps, stageshow for product demos, Cloudflare's web-perf and Google's Modern Web Guidance for checks.
 
 UI libraries are picked per project from a catalog that includes shadcn/ui, Radix, Base UI, Sonner, cmdk, NumberFlow, Magic UI, Aceternity UI, daisyUI, HeroUI and Ant Design.
+
+**Images** come from your own photos first, then an image tool you have connected, then Codex's `$imagegen` skill if Codex is installed and you say yes, then free stock photos. If none of those works, you get a labelled placeholder and a description of the missing shot.
 
 **None of these are required.** If an expert isn't installed, the skill falls back to its own rules for that phase and keeps going. Optional tools (Figma, Open Design, Chrome DevTools, Blender, Mobbin and others) are detected, never demanded, and each is suggested at most once.
 
@@ -108,6 +110,7 @@ design/
   research/       references and mood board
   directions/     the 4 samples; the chosen one is marked
   checks/         Playwright scripts and screenshots
+  images/         prompts and tries for generated images
   snapshots/      one per edit batch, for rollback
   handoff/        data contract, component map, states, README
   prototype/      demo mode only
@@ -135,7 +138,9 @@ interface-studio/
   references/       one rules file per phase, loaded only when needed
     interview.md  research.md  direction.md  build.md  check.md
     polish.md     handoff.md   upkeep.md     shared.md
-    canvas.md     libraries.md
+    canvas.md     libraries.md   images.md
+  scripts/
+    covered-text.js   finds floating elements that cover text
   templates/
     brief.md        the shape of the project brief
 evals/            compare two versions of the skill; not loaded by it
