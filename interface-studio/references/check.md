@@ -28,6 +28,7 @@ Use a real browser. Playwright works almost anywhere.
 - **Flows:** click through every flow, including wrong input, empty and error states, and long text.
 - **Covered text:** scroll a quarter screen at a time and run `scripts/covered-text.js` at each step.
 - **Keyboard and reduced motion.** Let fonts load before taking screenshots. Look at moving parts while they move, not only in stills.
+- **Sound and video:** play them through the page's own buttons and confirm that something really comes out. Measuring the audio on its own misses a page that mutes it.
 - **After a change:** compare with the earlier screenshots, so nothing else moved.
 - **Detector:** `npx -y impeccable@latest detect --json <file or URL>` is free and rule-based. Treat its findings as hints, not orders.
 - **Before handoff:** speed, accessibility and image sizes.
