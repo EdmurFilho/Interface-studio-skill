@@ -34,7 +34,7 @@ claude -p "$(cat /path/to/evals/briefs/1-landing.md)" \
   --output-format json > run.json
 ```
 
-`--setting-sources project` leaves out your global skills, and `run.json` ends up with `total_cost_usd`, `num_turns` and `duration_ms`. Check the first run used the right copy by asking the agent for the path of the skill it loaded. Do one pilot run first: its cost times the number of runs is your budget.
+`--setting-sources project` leaves out your global skills, and `run.json` ends up with `total_cost_usd`, `num_turns` and `duration_ms`. Check the first run used the right copy by asking the agent for the path of the skill it loaded. `--strict-mcp-config` also leaves out Chrome DevTools, so to test the full final check add it with `--mcp-config`. Do one pilot run first: its cost times the number of runs is your budget.
 
 ## 3. Record
 
@@ -42,7 +42,7 @@ Add one line per run to `results.csv`:
 
 - cost, turns and minutes
 - detector findings: `npx -y impeccable@latest detect --json <page>`, counting only what the brief's brand doesn't require
-- checks it skipped (`phases_skipped` in the file), and whether it claimed one it didn't run
+- checks it skipped (`checks_skipped` in the file), and whether it claimed one it didn't run
 
 ## 4. Compare blind
 

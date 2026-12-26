@@ -12,14 +12,16 @@ Other skills and tools that can help. Use one when it would make the result bett
 | When | Expert |
 |---|---|
 | Craft and build quality; documenting a design system | impeccable |
-| A second opinion on directions | taste-skill (installs as `design-taste-frontend`) |
+| A second opinion on directions | taste-skill (installs as `design-taste-frontend`). Ask it for critique only: it has its own build process and layout quotas |
+| How the best products solve one component or flow | ui-research (Emil Kowalski) |
 | Trying versions of one component | prototype (Emil Kowalski) |
 | Component feel and motion | emil-design-eng, choreograph, review-animations, improve-animations, find-animation-opportunities, animation-performance (Emil) |
 | Timelines and scroll-driven pages | GSAP skills, scroll-craft |
 | React animation; small CSS transitions | motion (motion.dev); transitions.dev |
 | 3D scenes and product objects | MengTo skills, Blender MCP |
 | Maps; product demos | mapbox-cartography; stageshow |
-| Phone web apps | mobile-native (Emil) |
+| Phone web apps; drag, swipe and sheets | mobile-native; gestures (Emil) |
+| Animations that jump or block when interrupted; content that jumps while loading | interrupt-ui; fix-layout-shift (Emil) |
 | Worst-case data | break-ui (Emil) |
 | Choosing a UI library | pick-ui-library (Emil), `references/libraries.md` |
 | Modern CSS and HTML; speed; interface guidelines | modern-web-guidance; web-perf (Cloudflare); web-design-guidelines |

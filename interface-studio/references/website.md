@@ -1,6 +1,6 @@
 # Websites
 
-For landing pages, brand sites, portfolios, shops and pricing pages. Advice, not steps. Much of it comes from a 42-video UI/UX playlist, so treat it as strong defaults and break it for a good reason.
+For landing pages, brand sites, portfolios, shops and pricing pages. Advice, not steps. Treat it as strong defaults and break it for a good reason.
 
 ## What good means here
 
@@ -18,14 +18,17 @@ Most visitors come once and leave quickly. The page should make them understand,
 - Cut feature copy hard. Say it in plain words.
 - Put proof near the decision it supports, and use only real proof.
 - Change pace between sections, so the last one is as considered as the first.
+- Every screen of scrolling should add a fact, a feeling or a choice. If two in a row don't, shorten them. A direction that worked as a short sample often gets stretched when it's built.
 - Standard things stay where people look for them: logo, menu, cart, footer.
 
 ## Selling something
 
 - Show the product large and in use, with the client's own photos. Options are visible, not hidden in dropdowns, and the pictures follow the choice.
+- Show how big it is with one real photo: held, worn, in a room or beside something familiar.
 - Few plans, clearly different, with the price easy to find. Say who each one is for.
 - Never use fake urgency, fake stock levels or fake discounts.
-- The confirmation says what was bought, what was paid, what happens next and who to contact.
+- Show a total only once it's true, after the choices that set it.
+- The confirmation says what was bought, what was paid, what happens next, how to get a refund and who to contact.
 
 ## Experts worth calling
 

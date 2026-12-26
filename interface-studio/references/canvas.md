@@ -11,4 +11,6 @@ Check what's really available before choosing:
 
 If you're in a container and can't see the user's apps, ask instead of assuming there's no canvas.
 
+Keep the chosen direction as a working file where you can. Build from it and compare the result with it, because a description of a design loses the details that won.
+
 Whichever you use, let every direction show the same part of the product, so the user compares ideas and not content. Each one can use its own words.
