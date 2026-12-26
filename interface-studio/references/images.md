@@ -45,7 +45,19 @@ It's ready when all of these are true:
 
 **If something fails, ask the tool for a specific adjustment.** Give it the image back and name the one thing to change and what must stay: "Move the light to the left and keep everything else the same", not "make it better". If the whole shot is wrong, rewrite the shot description and start again.
 
-**Keep going while tries clearly improve,** within any limit the user approved. If three in a row don't, change the shot or the source. Never use an image with visible faults. In the image list, record only the outcome: kept, adjusted or replaced.
+**Corrections have a limit,** so image-making can't loop and use up the user's limits:
+
+| When | Corrections per image, after the first try |
+|---|---|
+| Before the user picks a direction | 1. It's a draft, so it only has to show the idea |
+| After the user picks a direction | 3 |
+
+- Starting the shot again or switching to another image tool counts as a correction. The count starts fresh once, when a direction is picked, and not for later review or polish rounds.
+- Stop early when an image is ready or a correction didn't help. A limit the user set replaces these, and they can always ask for more.
+- **At the limit,** use the best try if it has no visible faults. Otherwise use stock or a labelled placeholder, whichever is honest for that shot.
+- **Report what's left.** When you show the final version, list each image that still needs work and the adjustment you'd make next, and let the user decide.
+
+In the image list, record the number of tries and the outcome: kept, adjusted, replaced or still needs work.
 
 Judge stock photos the same way. You can't adjust those, so pick another one.
 
@@ -59,9 +71,9 @@ Codex (OpenAI's coding agent) comes with an image skill called `$imagegen`. It n
 
 **2. Ask before the first run in each project.** Finding Codex isn't permission to run it. Fill this in:
 
-> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …]. Images it makes may be sent back to OpenAI too, to correct them or to match the others to them.
+> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …]. Each image can take up to [1 correction for drafts, 3 for finals], which also count. Images it makes may be sent back to OpenAI too, to correct them or to match the others to them.
 
-- **Yes:** it covers that number of images, up to 3 tries each, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
+- **Yes:** it covers that number of images, with corrections up to the limits above, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
 - **No, or nobody is there to answer:** go to stock photos.
 - Permission already given in the user's request counts as a yes, within any limit it sets.
 - Record the answer in the brief, and don't ask again after a no.
