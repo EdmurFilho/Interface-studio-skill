@@ -8,12 +8,21 @@ People use an app again and again to get something done. It should be fast to re
 
 **The idea still matters, but it lives in how the work gets done:** a view shaped by this product's data, a step that disappears, a control that fits the task exactly. A strong app idea saves the user something. Novelty in where standard controls sit costs them something.
 
+## Keep the look quiet
+
+People look at an app for hours, so a loud look tires them and hides what matters. Unless the brand or the user asks for more:
+
+- Mostly neutral surfaces and text, one accent for actions, and other colours only for status. If everything is coloured, nothing stands out.
+- No theme or metaphor as the interface: shifts drawn as aprons or tiles are charming once and in the way by the tenth visit. Use a familiar list, table, calendar or form where it does the job.
+- Character comes from precise type, spacing, good words, one well-made detail and how smoothly the main task goes. Quiet doesn't mean generic or unfinished.
+- Playful products, such as games, learning or children's apps, can be louder. Keep the working screens calm even there.
+
 ## Before drawing
 
 - Write down who uses it, where, how often, and the two or three tasks that matter most. Design those as flows from start to finish, not as separate screens.
 - Know the data: what's typical, longest, empty, late or wrong. Use realistic data in every draft.
 - See how shipped apps solve the same flow (Mobbin, if connected). Take the structure and the small trust details, not the skin.
-- Directions should differ in how the product works, such as a timeline, a map, a queue or a conversation. Four skins of the same dashboard aren't four directions. Show each one with its main task working.
+- Directions should differ in how the product works, such as a timeline, a map, a queue or a conversation. Four skins of the same dashboard aren't four directions, and neither are four themes. Show each one with its main task working.
 
 ## Structure
 

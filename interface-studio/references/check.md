@@ -20,7 +20,7 @@ Give the reviewer the brief, the chosen direction, the working page and screensh
 
 For an app, replace questions 1 and 5 with these:
 
-> 1. Do the two or three main tasks from start to finish, then do each again. What slowed you down the second time? Which step could disappear?
+> 1. Do the two or three main tasks from start to finish, then do each again. What slowed you down the second time? Which step could disappear? Is any colour, picture or theme there only for decoration, and would it tire you after a month?
 > 5. Try the worst data: empty, very long, late, wrong, and many rows. What broke, and did the screen say what to do next?
 
 Fix what's real. The user's preference beats the reviewer's.
