@@ -1,66 +1,84 @@
 # Apps and product UI
 
-For dashboards, tools, mobile apps, settings, admin and any screen people come back to. Advice, not steps. Most of it comes from a 42-video UI/UX playlist, so treat it as strong defaults and break it for a good reason.
+For dashboards, tools, mobile apps, settings, admin and any screen people come back to. Most of this comes from a 42-video UI/UX playlist and the user's own feedback. Treat it as strong defaults: follow it unless this product gives you a real reason not to. An existing design system wins over the numbers here.
 
 ## What good means here
 
 People use an app again and again to get something done. It should be fast to read, hard to get wrong and pleasant on the hundredth visit.
 
-**The idea still matters, but it lives in how the work gets done:** a view shaped by this product's data, a step that disappears, a control that fits the task exactly. A strong app idea saves the user something. Novelty in where standard controls sit costs them something.
-
-## Keep the look quiet
-
-People look at an app for hours, so a loud look tires them and hides what matters. Unless the brand or the user asks for more:
-
-- Mostly neutral surfaces and text, one accent for actions, and other colours only for status. If everything is coloured, nothing stands out.
-- No theme or metaphor as the interface: shifts drawn as aprons or tiles are charming once and in the way by the tenth visit. Use a familiar list, table, calendar or form where it does the job.
-- Character comes from precise type, spacing, good words, one well-made detail and how smoothly the main task goes. Quiet doesn't mean generic or unfinished.
-- Playful products, such as games, learning or children's apps, can be louder. Keep the working screens calm even there.
+**The idea lives in how the work gets done:** a view shaped by this product's data, a step that disappears, a control that fits the task exactly. A strong app idea saves the user something. Moving standard controls to surprising places costs them something.
 
 ## Before drawing
 
-- Write down who uses it, where, how often, and the two or three tasks that matter most. Design those as flows from start to finish, not as separate screens.
+- Write a short description of the product: who uses it, where, how often, and the two or three tasks that matter most.
+- For each screen, note why someone opens it, what they do there, what they want next, and what to leave out.
+- Map each main task as a flow before styling anything. Design one flow at a time, starting from its core (often a heading, an input and a button), not from the header and sidebar.
 - Know the data: what's typical, longest, empty, late or wrong. Use realistic data in every draft.
 - See how shipped apps solve the same flow (Mobbin, if connected). Take the structure and the small trust details, not the skin.
-- Directions should differ in how the product works, such as a timeline, a map, a queue or a conversation. Four skins of the same dashboard aren't four directions, and neither are four themes. Show each one with its main task working.
+- Directions should differ in how the product works: what the main screen is, how a gap gets filled, how many steps it takes. Four skins or four themes of the same dashboard aren't four directions. Show each one with its main task working.
+
+## Keep the look quiet
+
+People look at an app for hours. A loud look tires them and hides what matters.
+
+- **No theme or metaphor as the interface.** Shifts drawn as aprons or tiles are charming once and in the way by the tenth visit. Use a familiar list, table, calendar or form where it does the job.
+- **Character comes from precision:** type, spacing, good words, one well-made detail, and how smoothly the main task goes. Quiet doesn't mean generic or unfinished.
+- Go louder only when the brand or the user asks, or the product is playful, such as a game or a children's app. Keep the working screens calm even there.
+
+**Colour**
+- Expect roughly 90% neutral surfaces, with very little left for colour. Colour only what is active, has changed or needs attention.
+- Neutrals do the structure: about four background levels, one or two border tones and three text tones. Tell surfaces apart with small steps in lightness, not with coloured blocks. Avoid pure black on pure white and dark borders.
+- One accent, and it means "you can act on this". Don't flood surfaces with the brand colour.
+- Status colours are separate from the accent, and always come with an icon or words. Red is for what's urgent or destructive.
+- Dark mode is its own palette: bigger steps between surfaces, raised surfaces lighter, dimmer text, softer colours, borders instead of shadows.
+
+**Type and space**
+- One family is usually enough. Small steps between sizes (a ratio near 1.17 from 16px), rarely above 24px on dashboards. Phone body text is around 17px.
+- Make hierarchy with weight and text tone before size. To make something stand out, first quiet what's around it.
+- Space on a 4px scale. The closer the relationship, the smaller the gap. Dense is fine, cramped isn't: start generous, then tighten what belongs together.
+- Line things up on strong shared edges. Grouping and an edge often replace a card. Never put cards inside cards.
+- One radius for small components, one icon set with matched strokes, and soft shadows only on things that float.
 
 ## Structure
 
-- One main job per screen. The most important information comes first, and page actions stay in one place.
-- Frequent actions are always visible, occasional ones sit in a menu, and minor ones can wait for hover on desktop. Nothing essential depends on hover.
-- Show a summary first and the detail when asked.
-- Choose the container by the job: popover for light context, side panel for detail beside a list, modal only for short tasks that must block, full page for big content.
-- Keep navigation short, with a clear active state. The user should always know where they are and how to get back.
+- One main job and one primary action per screen. The most important information comes first, and page actions stay in one place.
+- Put familiar things where people expect them. Be new in how well it works, not in where the menu is.
+- Main actions are always visible, occasional ones go in a menu or popover, and minor ones can wait for hover on desktop. Nothing essential depends on hover, and every unusual icon has a label or tooltip.
+- Show a summary first and the detail when asked. Fewer choices per screen; split long forms into steps.
+- **Sidebar:** icon and label, grouped by relevance, five to nine items, a clear active state, settings and help at the bottom.
+- **Containers:** popover for light context, side panel for detail beside a list, modal only for short tasks that must block, toast for results, full page with a way back for big content.
 
 ## Data
 
-- Let the data pick the form. Time wants a timeline, places want a map, fixed values become chips. A table is right for comparing many rows.
-- Tables: right-align numbers, and offer search, filter, sort and bulk actions when there are enough rows to need them.
-- Charts: plain types, honest axes, exact values on demand. Lead with what the data says.
-- Colour marks what's active, changed or urgent. Show each number once.
+- Let the data pick the form. Values from a fixed set become chips, time wants a timeline or calendar, places want a map, and a table is right for comparing many rows.
+- **Tables:** right-align numbers, cut long text without losing it, and offer search, filter, sort, row actions and bulk actions when there are enough rows to need them.
+- **Charts:** plain types, honest axes, exact values on demand. Lead with what the data says.
+- Show each number once. Don't decorate with big statistics or icons.
 - Mark problems where they're first seen, and say what to do next.
 
 ## Behaviour
 
-- Every action gets a visible response at once. If the work takes longer than about 400 ms, show progress or update first and fix up later.
-- Prefer undo and autosave to "Are you sure?" and Save buttons. Confirm only what can't be undone.
-- Design every state along with the normal one: first run, empty, no results, loading, error, no permission, offline, very long text.
-- Accept what people type, such as loose dates and phone formats. Keep what they entered when something fails.
-- Frequent users need speed: keyboard shortcuts, a command menu or bulk actions, where the job calls for them.
-- Onboarding leads to a first real result. Skip slideshow tours.
+- Every action gets a visible response at once. If the work takes longer than about 400 ms, show progress, or update first and correct later.
+- Prefer undo, autosave and "recently deleted" to "Are you sure?" and Save buttons. Confirm only what can't be undone, such as sending to many people or moving money.
+- Design every state: hover, pressed, focus, disabled, loading, error, success, first run, empty, no results, no permission, offline, very long text. An empty screen points at the first useful action.
+- Move complexity into the system: smart defaults, loose dates and phone formats accepted, entered text kept when something fails.
+- Frequent users need speed: keyboard shortcuts, a command menu or bulk actions, where the job calls for them. Put the main target close to where the user is already working.
+- Get small interactions right: menus that stay open while the pointer moves diagonally towards them, buttons that act on release, dragging that shows where the item will land.
+- Onboarding asks a few questions, then leads to a first real result. No slideshow tours.
 - Motion shows what changed and where it went. Keep it short on anything done often, and save the delight for finishing something.
 
 ## Phone apps
 
-- Rethink the screen for the thumb instead of stacking the desktop version. Touch targets are at least 44px.
-- Three to five main destinations in a bottom bar suit most apps. Bottom sheets keep people in context.
+- Rethink the screen for the thumb instead of stacking the desktop version. A crowded sidebar can become a home screen. Touch targets are at least 44px.
+- Three or four main destinations in a bottom bar, five at most. Bottom sheets keep people in context.
+- One job per screen, and one scroll direction per section. Hide controls the current mode doesn't need.
 - Respect safe areas, the keyboard, the back gesture and each platform's habits.
 
 ## Consistency
 
-- Set the type scale, spacing, colour roles and component states before the second screen. The same thing looks and behaves the same everywhere.
+- Set the colour roles, type steps, spacing and component states before the second screen. The same thing looks and behaves the same everywhere.
 - A UI library is often right here (`references/libraries.md`). Restyle it, so the app doesn't look like the library's demo.
 
 ## Experts worth calling
 
-The ones that help most with apps: break-ui for worst-case data, prototype for trying one component several ways, pick-ui-library, emil-design-eng for component feel, mobile-native for phone web apps, and impeccable for build quality. See `routing.md`.
+break-ui for worst-case data, prototype for trying one component several ways, pick-ui-library, emil-design-eng for component feel, mobile-native for phone web apps, impeccable for build quality (its quieter and distill commands help when a screen is too busy). See `routing.md`.
