@@ -7,11 +7,11 @@ Open this when the design needs an image that nobody has yet. Keep the list of i
 - **Never generate, or fill in with stock, what visitors will take as fact:** the client's real products, places, staff, customers, work or results. Ask for a photo; until it arrives, use a labelled placeholder.
 - **Fine to make:** scenes, textures, backgrounds, objects, illustrations and concept shots that don't claim to be the real thing. For an invented brand or a demo, anything goes.
 - **Editing the user's own photos** (crop, light, background) is fine if the product, person or place itself doesn't change.
-- Icons, logos, diagrams and simple shapes are drawn in SVG or CSS, not generated.
+- Icons, logos, diagrams and simple shapes end up as clean SVG or CSS. Generated sketches can help you explore them.
 
 ## Where images come from
 
-Go down the list for each missing image and stop at the first source that works:
+Prefer them in this order, but use whichever gives the best honest image:
 
 1. **The user's own photos and assets.** Always first.
 2. **An image tool already connected:** any MCP or built-in tool in the session that makes images (Higgsfield, Canva, Figma and others; Blender for products, objects and 3D). Check the tools you really have. If it costs credits, show the cost and get a yes first.
@@ -24,10 +24,12 @@ A design that works without the image is also a good answer. Suggest it when sou
 ## How to work
 
 - **Write the shot first.** Every image to be made or found has a one-line shot description in the image list: subject, angle, light, background, and where text will sit.
-- **Key image first.** Make it alone and show it. Once the user approves it, make the others to match its light, colour and style, giving it to the tool as a reference image where possible.
-- **When to start:** after the direction is picked. If the directions can't be judged without a photo, make a draft for them first.
+- **Key image first.** It usually helps to make it alone, show it, and then make the others to match its light, colour and style, giving it to the tool as a reference image where possible.
+- **When to start:** usually after the direction is picked. If a direction can't be judged without a photo, draft one first.
+- **A mockup as a sketch:** for an expressive website, an image tool can draw a whole first screen to explore a direction, once any cost is approved. Rebuild the text and controls in code.
+- **Video and sequences:** decide the first and last frame, camera move, loop point, phone crop and still fallback before making it.
 - **Judge every image, and ask for adjustments** (next section). Never put headlines, prices or interface text inside an image.
-- **Save** finals in the project's own asset folder (`design/prototype/assets/` in demo mode), sized and compressed for the web, and update the image list. Prompts and rejected tries stay in `design/images/`.
+- **Save** finals in the project's own asset folder (`design/prototype/assets/` for a standalone demo), sized and compressed for the web, and update the image list. Prompts and rejected tries stay in `design/images/`.
 
 ## Judge each image, then adjust
 
@@ -43,7 +45,19 @@ It's ready when all of these are true:
 
 **If something fails, ask the tool for a specific adjustment.** Give it the image back and name the one thing to change and what must stay: "Move the light to the left and keep everything else the same", not "make it better". If the whole shot is wrong, rewrite the shot description and start again.
 
-**At most 3 tries per image,** counting the first. After the third, use the best one only if it has no visible faults; otherwise move to the next source. In the image list, record only the outcome: kept, adjusted or replaced.
+**Corrections have a limit,** so image-making can't loop and use up the user's limits:
+
+| When | Corrections per image, after the first try |
+|---|---|
+| Before the user picks a direction | 1. It's a draft, so it only has to show the idea |
+| After the user picks a direction | 3 |
+
+- Starting the shot again or switching to another image tool counts as a correction. The count starts fresh once, when a direction is picked, and not for later review or polish rounds.
+- Stop early when an image is ready or a correction didn't help. A limit the user set replaces these, and they can always ask for more.
+- **At the limit,** use the best try if it has no visible faults. Otherwise use stock or a labelled placeholder, whichever is honest for that shot.
+- **Report what's left.** When you show the final version, list each image that still needs work and the adjustment you'd make next, and let the user decide.
+
+In the image list, record the number of tries and the outcome: kept, adjusted, replaced or still needs work.
 
 Judge stock photos the same way. You can't adjust those, so pick another one.
 
@@ -57,9 +71,9 @@ Codex (OpenAI's coding agent) comes with an image skill called `$imagegen`. It n
 
 **2. Ask before the first run in each project.** Finding Codex isn't permission to run it. Fill this in:
 
-> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …]. Images it makes may be sent back to OpenAI too, to correct them or to match the others to them.
+> I need [number] images and no image tool is connected, but Codex is installed here. Can I run `codex exec` with its `$imagegen` skill to create them? It uses your Codex limits (images use them about 3–5 times faster than normal messages) and sends OpenAI the image descriptions[, plus these photos: …]. Each image can take up to [1 correction for drafts, 3 for finals], which also count. Images it makes may be sent back to OpenAI too, to correct them or to match the others to them.
 
-- **Yes:** it covers that number of images, up to 3 tries each, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
+- **Yes:** it covers that number of images, with corrections up to the limits above, and sending back the images made for this project. Ask again if you need more images or want to send any other photo or file.
 - **No, or nobody is there to answer:** go to stock photos.
 - Permission already given in the user's request counts as a yes, within any limit it sets.
 - Record the answer in the brief, and don't ask again after a no.

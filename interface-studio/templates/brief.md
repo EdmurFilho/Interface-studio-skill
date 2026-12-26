@@ -14,7 +14,7 @@ Keep it short. Mark guesses as "Assumed: …" so the user can correct them. Reco
 
 ## Chosen direction
 
-The user's pick, its idea in one sentence, and anything they mixed in.
+The user's pick, its idea in one sentence, and anything they mixed in. Then what must be there for it to be this direction: what you'd recognise without the logo, the first screen, and the key interaction.
 
 ## Decisions and open questions
 

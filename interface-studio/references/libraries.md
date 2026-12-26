@@ -2,7 +2,7 @@
 
 Open this if the project needs a UI library. Many pages don't.
 
-Pick **one** styled system per project. Theme it from the chosen direction; never ship its default look.
+Pick **one** styled system per project. In a new project, theme it from the chosen direction and never ship its default look. In an existing one, use what's there.
 
 | Role | Libraries | When |
 |---|---|---|

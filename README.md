@@ -51,7 +51,7 @@ Install tiers:
 | Tier | Includes |
 |---|---|
 | **Core** | The skill, impeccable, taste-skill, Emil Kowalski's skills, Vercel's web design guidelines, Playwright |
-| **Everything** | Core, plus motion, specialist and checking skills and Chrome DevTools for agents: about 30 skills in all, only the ones the workflow uses |
+| **Everything** | Core, plus motion, specialist and checking skills and Chrome DevTools for agents: about 35 skills in all, only the ones the workflow uses |
 
 **Requirements:** Node.js 22.20 or newer, npm and git.
 
@@ -61,7 +61,7 @@ Install tiers:
 npx skills@latest add https://github.com/EdmurFilho/interface-studio-skill -g
 ```
 
-Or copy the `interface-studio` folder into your agent's skills folder by hand (for Claude Code, `~/.claude/skills/`). The skill works on its own and suggests the core experts the first time it runs.
+Or copy the `interface-studio` folder into your agent's skills folder by hand (for Claude Code, `~/.claude/skills/`). The skill works on its own; the experts are extra.
 
 ---
 
@@ -89,7 +89,8 @@ interface-studio/
   routing.md        expert skills and optional tools
   SETUP.md          setup instructions any agent can follow
   references/       opened only when useful
-    craft.md      check.md      images.md
+    website.md    app.md        craft.md
+    check.md      images.md
     canvas.md     libraries.md  handoff.md
   scripts/
     covered-text.js   finds floating elements that cover text

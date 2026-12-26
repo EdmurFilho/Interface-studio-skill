@@ -4,7 +4,7 @@ Follow this file when the user asks you to set up, install or update this skill,
 
 **Default: install everything, but ask first.** Before installing anything, send one question (the question tool if you have one), then follow the answer:
 
-> I can set up interface-studio and everything it uses. That means about 30 skills from 12 repos, Playwright's browser and Chrome DevTools for agents. How much should I install?
+> I can set up interface-studio and everything it uses. That means about 35 skills from 12 repos, Playwright's browser and Chrome DevTools for agents. How much should I install?
 > - **Everything** (recommended)
 > - **Core only:** the skill, the core experts and Playwright
 > - **Let me pick**
@@ -48,7 +48,7 @@ Where a row names skills, install **only those**. The repos hold many more, and 
 | Repo | `--skill` | What it gives the skill |
 |---|---|---|
 | `pbakaus/impeccable` | `impeccable` | Leads the build; audit, DESIGN.md, the detector |
-| `emilkowalski/skills` | `emil-design-eng pick-ui-library prototype break-ui learn-taste choreograph mobile-native review-animations improve-animations remove-animations find-animation-opportunities animation-performance animation-vocabulary` | UI library choice, worst-case data, motion |
+| `emilkowalski/skills` | `emil-design-eng pick-ui-library prototype break-ui learn-taste choreograph mobile-native ui-research gestures interrupt-ui fix-layout-shift review-animations improve-animations remove-animations find-animation-opportunities animation-performance animation-vocabulary` | UI library choice, worst-case data, motion, gestures, component research |
 | `Leonxlnx/taste-skill` | `design-taste-frontend` | Second opinion on direction |
 | `vercel-labs/agent-skills` | `web-design-guidelines` | UI review checklist |
 
@@ -138,7 +138,7 @@ Don't download or run installers for these. If the user asks you to, confirm fir
 
 ## 6. Per-project tools (skip during setup)
 
-shadcn MCP, Storybook MCP and design-system linters (`@shadcn/lint`, `onsystem`) are set up per project, when a project uses them. The skill suggests them at the right phase. Don't install them globally.
+shadcn MCP, Storybook MCP and design-system linters (`@shadcn/lint`, `onsystem`) are set up per project, when a project uses them. The skill suggests them when they'd help. Don't install them globally.
 
 ## 7. Verify and report
 
