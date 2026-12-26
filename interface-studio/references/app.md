@@ -39,12 +39,21 @@ People look at an app for hours. A loud look tires them and hides what matters.
 - Line things up on strong shared edges. Grouping and an edge often replace a card. Never put cards inside cards.
 - One radius for small components, one icon set with matched strokes, and soft shadows only on things that float.
 
+## Show less
+
+Too much information is the most common way an app fails, even when it's tidy and quiet.
+
+- Open on what needs the person now, not on everything the app knows. An answer to accept beats data to work out: "Amadou is ill. Joana can." with one button, instead of a full schedule to search.
+- Give each screen the few facts that decide the next step. Everything else, such as full tables, totals, history and people who don't fit, is one tap away.
+- When a screen feels busy, remove or move things before you restyle them. For each item, ask what would go wrong if it weren't there.
+- Some jobs need the whole picture, such as planning a month or comparing many rows. Give them their own view instead of putting it on the first screen.
+
 ## Structure
 
 - One main job and one primary action per screen. The most important information comes first, and page actions stay in one place.
 - Put familiar things where people expect them. Be new in how well it works, not in where the menu is.
 - Main actions are always visible, occasional ones go in a menu or popover, and minor ones can wait for hover on desktop. Nothing essential depends on hover, and every unusual icon has a label or tooltip.
-- Show a summary first and the detail when asked. Fewer choices per screen; split long forms into steps.
+- Fewer choices per screen; split long forms into steps.
 - **Sidebar:** icon and label, grouped by relevance, five to nine items, a clear active state, settings and help at the bottom.
 - **Containers:** popover for light context, side panel for detail beside a list, modal only for short tasks that must block, toast for results, full page with a way back for big content.
 
