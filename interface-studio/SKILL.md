@@ -1,6 +1,6 @@
 ---
 name: interface-studio
-description: Designs and builds website and app interfaces with the user, from brief to handoff. Shows distinct directions to choose from, builds the chosen one in the real stack or as a demo, has it independently reviewed, and refines it with the user. Use for landing pages, sites, dashboards, mobile apps, screens and components: new UI, redesigns, "make this look better", UX problems and design critiques. Also sets up its own dependencies when asked.
+description: Designs and builds website and app interfaces with the user, from brief to handoff. Shows distinct directions to choose from, builds the chosen one in the real stack or as a demo, has it independently reviewed, and refines it with the user. Use for landing pages, sites, dashboards, mobile apps, screens and components, whether new, redesigned or just needing to look better, and for UX problems and design critiques. Also sets up its own dependencies when asked.
 ---
 
 # Interface Studio
